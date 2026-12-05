@@ -143,7 +143,7 @@ Durable capability axes for recommending a model set. The *mapping* decays with 
 
 | Tool | Durable strength | Recommend when the topic is… |
 |------|------------------|------------------------------|
-| **Gemini** | Breadth (Google index), pre-run **editable plan** (now the only surviving pre-run control on any tool), source-off private runs, Audio Overview | Freshness, breaking news, broad live crawl; large multimodal or document sets; an audio summary; **any run where you need to constrain scope before execution**. Operator is on Google AI Pro, so **report visuals are unavailable** |
+| **Gemini** | Breadth (Google index), pre-run **editable plan** (now the only surviving pre-run control on any tool), source-off private runs, Audio Overview | Freshness, breaking news, broad live crawl; large multimodal or document sets; an audio summary; **any run where you need to constrain scope before execution**. Report visuals depend on the user's Google plan (see the User plan profile in §2) |
 | **ChatGPT** | Format-strict output, cleanest exports, decent audit trail, mid-run interruption | Format-strict reports that must survive export; mixed private and web reconciliation via connectors. **No longer the scoping tool** — Sites restriction is not reliably present, so stop recommending ChatGPT on the strength of domain restriction |
 | **Claude** | Strongest self-calibration, long-document synthesis, fewer wrong figures and citations (Opus 5.5), literal instruction-following (Sonnet 5.5, inherited) | Expensive-to-be-wrong, calibration-critical, document-grounded synthesis, contested or nuanced questions |
 | **(none)** | — | A single fact or one interdependent reasoning thread is **not deep research**; use plain chat with search |
@@ -152,6 +152,21 @@ Durable capability axes for recommending a model set. The *mapping* decays with 
 - **Claude:** the **first prompt**. There is no editable plan, so it carries the full alignment load: audience and decision, deliverable and required sections, source tiering, exclusions, named private sources, uncertainty flags.
 - **Gemini:** the **editable plan**. The plan, not prompt length, determines the queries. Inject named entities, market, time window, source tiers, and exclusions there. This is now the **only** pre-run editing surface across the three tools, which raises Gemini's value on any scope-sensitive topic.
 - **ChatGPT:** the **first prompt**, same as Claude. The plan and clarifying-question steps are no longer reliably present, and a 30-second countdown is not an editing window. Mid-run interruption is the only remaining in-flight control.
+
+### 4a. Leg roles to apps (used by job-types.md)
+
+Job-type records name a leg's role and source class, never an app. This table is the only place that maps them. Mapping set 2026-12-05 from the axes in §4 and §9 and from the app choices in the September 2026 job-type ontology. It is a judgment from this file, not a new tool check. Re-check when §4 changes.
+
+| Leg role | Default app | Why | If the user lacks it |
+|---|---|---|---|
+| breadth | Gemini | Widest live index and the only editable pre-run plan, so scope can be set before queries fire | ChatGPT |
+| depth | Claude | Best calibration and long-document reasoning | ChatGPT |
+| recency | Gemini | Freshness and recent events (§9) | ChatGPT |
+| status | ChatGPT, with the allowed domains written into the prompt as source tiers | Format-strict, cited tables of official state (GA, pricing, SLA) | Gemini, same domain list |
+| verifier | Claude, or the judge's verification step in Claude Code | Checks claims against official pages | Any leg with web fetch |
+| interviewer | A person | Primary research needs people | None |
+
+Two legs on the same app are fine when they differ by source class. A SINGLE job runs on the depth app.
 
 ---
 
@@ -255,6 +270,7 @@ Durable capability axes for recommending a model set. The *mapping* decays with 
 
 | Date | Change | Trigger |
 |---|---|---|
+| 2026-12-05 | Added §4a leg roles to apps, so the 17 job-type records in job-types.md name roles only. Removed the last operator-plan assumption in §4 (Gemini report visuals) | Research job types wired into this skill |
 | 2026-12-05 | Partial update for vibekit. Claude: Fable 5.2 (2026-11-09) replaces Fable 5.1 as the top model; fallback targets Opus 4.8 and Opus 5 (Anthropic models overview and Fable 5.2 what's-new page). Gemini: app moved to Gemini 4 Hydrogen (all plans), Neon (AI Pro and Ultra), Carbon (Ultra) per gemini.google/subscriptions and Google's November 2026 recap; Deep Research report models not re-checked. ChatGPT: row marked stale; secondary sources report GPT-6.x, OpenAI release notes not reachable. Operator profile replaced by a user plan question so the skill works for anyone | Fable 5.2 and Gemini 4 releases; skill moved into the public vibekit repo |
 | 2026-10-08 | Full re-verification, all 22 claims. Claude: picker now Fable 5.1 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5, routing table moved to Opus 5.5 (default and merge) and Sonnet 5.5 (everyday); thinking cannot be turned off on any current model; Opus 5.5, Sonnet 5.5 and Haiku 5.5 also run classifiers; reasoning-extraction declines apply beyond Fable. ChatGPT: Instant now backed by GPT-5.6 Sol, GPT-6 Pro behind Pro on eligible plans, Instant auto-escalation removed on Plus and Pro, reasoning-limit fallback now 'another available model'. Gemini: picker moved to Flash-Lite / Flash / Pro with separate thinking levels; Deep Think is an Ultra thinking level. Operator plans re-confirmed. Open ChatGPT pre-run conflict unchanged. Carried, not re-verified: whether Research combines with extended thinking. audit_gate.py PASS | Opus 5.5 / Sonnet 5.5 / Haiku 5.5 release; 65 days since ChatGPT and Gemini rows were verified |
 | 2026-09-03 | Claude rows only: picker adds **Fable 5.1** as the largest model (Fable 5 and Opus 4.8 remain selectable); effort label **Extra** corrected to **Extra high**; thinking cannot be turned off on Fable 5.1 or Opus 5; single safety-fallback target replaced by the per-category fallback (Opus 5 bio, Opus 4.8 cyber); reasoning-extraction scope narrowed. Gemini and ChatGPT rows untouched and keep their 2026-08-04 dates. Sources: support.claude.com articles 8664678 (effort and thinking) and 15363606 (model switching), fetched 2026-09-03 | Fable 5.1 release; model-release-audit run on prompt-creator surfaced the same pages |

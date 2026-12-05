@@ -672,7 +672,7 @@ This skill serves as the upstream elicitation component in the research workflow
 | File | Purpose |
 |------|---------|
 | `references/epistemic-labeling-guide.md` | Epistemic classification protocol |
-| `../create-research-brief/SKILL.md` | The next step: turns this output into a research brief |
+| create-research-brief skill | The next step: turns this output into a research brief |
 
 ---
 

@@ -16,7 +16,7 @@ description: >
   responses from your own users (use product-management:synthesize-research).
 ---
 
-# Synthesize Research
+# Research Report
 
 Turn completed research into one report a person can act on. Inputs are finished, consolidated reports (the LLM-optimized output of `create-research-brief`'s merge), not raw model outputs. The output is human-first: a short, forwardable top layer over a skippable evidence layer.
 
@@ -138,6 +138,8 @@ Two layers. The split is the cognitive-load win and is purpose-agnostic; only th
 
 The two are slot-for-slot parallel, so the same body supports either by swapping the top layer.
 
+**Decision log.** In decision-mode, end the top layer with three fields: DECISION (what is being decided), PREDICTION (what you expect to happen if it goes this way, specific enough to check), REVISIT DATE (when to check; default to the job type's half-life if the input names one). In findings-mode, add them only when the user says what they decided. Offer to append the three fields, with the report's file name and date, as one row of `research/decisions.md` in the user's project. These rows are what later lets the user check whether past research held up.
+
 **Hard divider**, then the **evidence layer** (skipped by default, no length cap): the full synthesis, organized MECE by the active pattern, every entity, source, and caveat, plus a Layer 2 appendix (rolled-up provenance, comparison matrix, freshness) for downstream machine consumption.
 
 ---
@@ -183,6 +185,7 @@ Before completing the report:
 - [ ] Hard divider present; evidence layer MECE by pattern; Layer 2 appendix included
 - [ ] Self-review six checks passed
 - [ ] WHERE THIS FEEDS names the downstream target (findings-mode)
+- [ ] Decision log (decision, prediction, revisit date) present in decision-mode, and offered for `research/decisions.md`
 
 ---
 
@@ -202,14 +205,7 @@ Inherited machinery from the earlier merge design that this skill reuses: claim 
 
 Synthesis across reports is a high-stakes reasoning task. Run it with deep reasoning.
 
-```
-# API Configuration
-# model: "claude-opus-4-8"
-# thinking: {"type": "adaptive"}
-# effort: "max"
-# max_tokens: 32000   # raise toward 128000 for many-entity comparisons
-# Do not set budget_tokens / temperature / top_p / top_k: 400 error on the 4.7 generation and later (current list: prompt-creator/references/model-facts.md, PC-API-PARAMS)
-```
+Use the top judgment model at its highest effort setting. Do not pin a model name here; model facts live in one reference file per skill.
 
 If over-thinking simple single-report renders, drop to `high`.
 

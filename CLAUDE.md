@@ -22,3 +22,6 @@ A domain gets a plugin only once it has a skill. Do not add placeholder skills.
 5. Run `claude plugin validate plugins/vk-<domain>` before committing.
 6. Test a new or changed skill on one real project before calling it done.
 7. Before adding a skill, check whether an existing skill or a vendor skill already covers it. Extend before creating.
+8. A skill reads only files inside its own folder. Point to another skill by its name, never by a path such as `../other-skill/`. Paths break when skills are served over MCP or copied to another platform.
+9. Skill names are unique across the whole repo, not just within a plugin. Over MCP, one server serves every skill under a single prefix.
+10. Keep test fixtures and build files out of a skill folder where possible. Claude's skills-over-MCP beta scans skills of up to 400 KB, with text files up to 100 KB (secondary source, checked 2026-12-05).

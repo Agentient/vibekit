@@ -144,6 +144,31 @@ Apply the consolidated output template below.
 
 **When**: All models completed, topic well-bounded, minimal human intervention
 **Settings**: top judgment model at **High** effort (**Max** only for contested or high-stakes merges), web search ON, in a **fresh chat** (app/chat, not API). Paste legs as plain text where the app offers it; the merge prompt carries the Step 1.6 judge-discipline rules.
+**In Claude Code**: the judge can be a fresh subagent with its own context, and the verification step (fetch live sources for the top N load-bearing claims) can run with web fetch before the report is written. The Gemini and ChatGPT legs stay manual in their apps. Untested against a hand-run fresh-chat judge; compare the two on the first real DUAL job.
+
+### Premortem
+Used by: disconfirmation.
+**Process**:
+1. State the expected answer or the decision about to be made, in one sentence.
+2. Assume it failed one year from now. Each leg lists the most likely reasons, with evidence.
+3. Rank the reasons by likelihood and by cost if true.
+4. For each top reason, name the signal that would show it early (a kill criterion).
+5. Find a published base rate for the reference class, or say none was found.
+**Output**: Go or no-go, kill criteria, and the three decision-log fields.
+**When**: Before a commitment that costs more than a week to reverse, or when a comparison came back unanimous on a contested topic.
+
+### Per-Claim Verdict
+Used by: tool-fact-audit, domain-finding-refresh.
+**Process**:
+1. Load the pinned claim table (claim, source, date, stale-by).
+2. Check only claims past their stale-by date or named by a trigger.
+3. For each, fetch the official source and give one verdict: still true, changed, or cannot verify. Quote the source and date.
+4. Never re-stamp a claim without a fetched source. Abstain instead.
+**Output**: A delta table (unchanged, changed, cannot verify) and the decision each change affects. Changes are proposed, then applied only when the user approves.
+
+### None
+Used by: outcome-retrospective, and any SINGLE job with one leg.
+There is nothing to merge. Apply Steps 5 and 6 (false confidence audit, structured checks) to the single output, then add the decision-log fields.
 
 ---
 

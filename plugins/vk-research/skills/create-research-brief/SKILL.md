@@ -1,6 +1,6 @@
 ---
 name: "create-research-brief"
-description: "Design multi-model research strategies for Claude, Gemini, and ChatGPT deep research. Generates per-model prompts and the merge prompt that consolidates one run's outputs into a single report; owns that within-run consolidation. Recommends which models to use for the topic, generates app/chat (not API) prompts with the exact per-model settings to select for the operator's plan, strips obsolete prompt scaffolding, and asks via AskUserQuestion when anything is ambiguous. Accepts specs from research-interviewer. Use whenever the user wants a research brief, research plan, best practices for a technology, multi-model research, per-model deep-research prompts, or to merge one run's model outputs. Triggers: \"research brief\", \"research plan\", \"best practices for [tech]\", \"multi-model research\", \"prompts for Claude and Gemini\", \"merge my model outputs\". Not for synthesizing across multiple completed reports (use research-report).\n"
+description: "Design multi-model research strategies for Claude, Gemini, and ChatGPT deep research. Generates per-model prompts and the merge prompt that consolidates one run's outputs into a single report; owns that within-run consolidation. Recommends which models to use for the topic, generates app/chat (not API) prompts with the exact per-model settings to select for the user's plan, strips obsolete prompt scaffolding, and asks via AskUserQuestion when anything is ambiguous. Accepts specs from research-interviewer. Use whenever the user wants a research brief, research plan, best practices for a technology, multi-model research, per-model deep-research prompts, or to merge one run's model outputs. Triggers: \"research brief\", \"research plan\", \"best practices for [tech]\", \"multi-model research\", \"prompts for Claude and Gemini\", \"merge my model outputs\". Not for synthesizing across multiple completed reports (use research-report).\n"
 ---
 
 # Create Research Brief
@@ -26,13 +26,13 @@ Apply these unless the user says otherwise.
 ### Phase 1: Research Design
 
 1. **Detect input type** → Direct request OR Research Request Specification (from research-interviewer)
-2. **Classify research type** → Market / User / Competitive / Technology / Strategic / **Best Practices**
+2. **Name the job type** → Pick one of the 17 job types in [references/job-types.md](references/job-types.md) and state its decision in one line at the top of the brief. Take collection mode (SINGLE, DUAL, FULL, PRIMARY, HYPOTHESIS_FIRST, AUDIT), leg roles, merge mode, verification target, deliverable and quality gates from that record. If no decision sits behind the request, ask what the user will decide before going further
 3. **Assess topic risks** → Recency, contestation, source availability, false confidence, coverage gaps. Load [references/risk-assessment.md](references/risk-assessment.md).
 4. **Recommend model set + settings** → Use the Model Recommendation rubric (below) plus the capability axes and per-model settings in [references/tool-operating-profiles.md](references/tool-operating-profiles.md). Recommend *which* models to use from the topic + context. **ChatGPT defaults to Plus-tier settings.**
 5. **Clarification Gate** → If any material dimension is ambiguous, **or** to confirm the recommended model set/tier, ask via the **AskUserQuestion** tool **before** generating prompts. Skip only if a Research Request Specification is present and unambiguous. (See Clarification Gate.)
 6. **If Best Practices** → Load [references/best-practices-dimensions.md](references/best-practices-dimensions.md) and [references/technology-profiles.md](references/technology-profiles.md) for the 8-dimension framework and technology family profiles
 7. **Plan context budget** → Estimate combined output size, select context tier
-8. **Design strategy** → Finalize model roles and consolidation mode. Load [references/tool-operating-profiles.md](references/tool-operating-profiles.md) for current surfaces, settings, per-tool idiomatic prompting patterns, and the version-freshness guardrail.
+8. **Design strategy** → Map each leg role to an app with §4a of tool-operating-profiles.md, and confirm the merge mode from the job-type record. Load [references/tool-operating-profiles.md](references/tool-operating-profiles.md) for current surfaces, settings, per-tool idiomatic prompting patterns, and the version-freshness guardrail.
 9. **Generate prompts** → **App-framed (no API config, no model strings, no effort params)**, each prompt written to its tool's alignment surface (Claude = first prompt; Gemini = editable plan; **ChatGPT = first prompt**). **Settings go in a labelled block above the copy block, never inside the prompt.** Use templates from [references/model-profiles.md](references/model-profiles.md); for Best Practices, dimension fragments from [references/best-practices-dimensions.md](references/best-practices-dimensions.md)
 9a. **Prompt hygiene pass** → Before emitting, run every prompt against the delete list in [references/tool-operating-profiles.md](references/tool-operating-profiles.md) §3. Confirm each prompt still carries the keep-list elements: source tiering, required sections, exclusions, uncertainty flags, per-claim supporting-quote requirement, and any named private source.
 10. **Produce brief** → Use output template from [references/output-templates.md](references/output-templates.md)
@@ -114,6 +114,8 @@ Two behaviours still to state: on Plus and Pro, Instant no longer escalates on i
 
 ## Research Type Classification
 
+The job type from [references/job-types.md](references/job-types.md) drives the method. The broad types below only set the prompt's focus. Map them like this: Market = market-research, pricing-research. User = user-research-secondary, primary-user-research. Competitive = competitive-intelligence, landscape-mapping. Technology = comparative-evaluation, implementation-pattern, economic-analysis. Strategic = strategic-novel, process-methodology-research, disconfirmation. Best Practices = best-practices-pitfalls.
+
 | Type | Trigger Signals | Primary Focus |
 |------|----------------|---------------|
 | **Market** | market size, TAM, growth, segments | Market dynamics, sizing, competitive landscape |
@@ -191,6 +193,11 @@ Estimate combined output volume before generating prompts:
 | **Depth-First** | Strategic decisions, insight > coverage |
 | **Breadth-First** | Landscape mapping, unfamiliar domains |
 | **Agentic** | All models completed, topic well-bounded, minimal human intervention |
+| **Premortem** | Disconfirmation: before a commitment that is costly to reverse |
+| **Per-Claim Verdict** | Tool-fact audits and refreshes of past findings |
+| **None** | One leg, nothing to merge (outcome-retrospective, SINGLE jobs) |
+
+The job-type record names the default mode. The user can override it.
 
 For mode details and the full consolidation workflow: [references/consolidation.md](references/consolidation.md)
 
@@ -216,6 +223,8 @@ State the settings to select for each model in the generated brief. These are **
 ## Quality Gates
 
 ### Before completing research brief:
+- [ ] Job type named, with the one-line decision it feeds, at the top of the brief
+- [ ] Collection mode, leg roles, merge mode and verification N match the job-type record, or the override is stated
 - [ ] Input type detected (direct OR Specification)
 - [ ] If Specification: fields extracted, interview_confidence noted
 - [ ] If direct: objective is specific and actionable
@@ -264,6 +273,7 @@ State the settings to select for each model in the generated brief. These are **
 | File | Load When | Contents |
 |------|-----------|----------|
 | [references/tool-operating-profiles.md](references/tool-operating-profiles.md) | Before generating prompts; recommending models; checking versions/settings; running the hygiene pass | **Single source of truth for volatile facts.** Harness-routing rule, version-freshness guardrail, **per-model app settings (ChatGPT Plus default)**, **Prompt Hygiene delete/keep lists**, model-recommendation axes, per-tool operating profiles, idiomatic patterns, anti-patterns, steering vs fresh run |
+| [references/job-types.md](references/job-types.md) | Phase 1 step 2, naming the job type | 17 job-type records: decision fed, triggers, collection mode, leg roles, merge mode, verification, deliverable, quality gates, decay, sequence |
 | [references/model-profiles.md](references/model-profiles.md) | Generating prompts, assigning roles | Model strengths/weaknesses, research type specs, prompt templates, DUAL redistribution rules |
 | [references/output-templates.md](references/output-templates.md) | Producing the research brief | DUAL mode template, FULL mode template, Best Practices template, **merge prompt** |
 | [references/consolidation.md](references/consolidation.md) | Phase 2: consolidating research outputs | Consolidation workflow, disagreement protocol, self-review, output template, consolidation prompt |
