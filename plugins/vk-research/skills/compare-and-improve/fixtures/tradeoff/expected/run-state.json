@@ -1,0 +1,514 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-tradeoff",
+  "input_sha256": "b483bdcccbae12388feedcfd797ffc30c2efa42279a87f0423dad261f99c2840",
+  "stage": "done",
+  "source_index": 2,
+  "cluster_index": 1,
+  "revision_round": 0,
+  "contract": {
+    "objective": "Reconcile governance and autonomy.",
+    "decision_statement": null,
+    "audience": "A technical reviewer",
+    "requirements": [
+      {
+        "id": "R1",
+        "statement": "Balance policy consistency and local delivery autonomy.",
+        "origin": "explicit",
+        "basis": "Stated in the original request.",
+        "necessity": "must",
+        "importance": "high",
+        "acceptance_test": "The answer explicitly addresses: Balance policy consistency and local delivery autonomy."
+      },
+      {
+        "id": "R2",
+        "statement": "Require a pilot before assuming feasibility.",
+        "origin": "explicit",
+        "basis": "Stated in the original request.",
+        "necessity": "must",
+        "importance": "high",
+        "acceptance_test": "The answer explicitly addresses: Require a pilot before assuming feasibility."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "Q1",
+        "name": "request_fidelity",
+        "weight": 0.6,
+        "critical": true,
+        "anchors": {
+          "0": "Does not answer the request.",
+          "1": "Addresses a small part.",
+          "2": "Partial answer with a material omission.",
+          "3": "Meets the main request with a minor omission.",
+          "4": "Meets every explicit request element."
+        }
+      },
+      {
+        "id": "Q2",
+        "name": "decision_usefulness",
+        "weight": 0.4,
+        "critical": false,
+        "anchors": {
+          "0": "No usable decision guidance.",
+          "1": "Vague direction only.",
+          "2": "Some concrete guidance, with substantial gaps.",
+          "3": "Actionable guidance with stated limits.",
+          "4": "Actionable, coherent guidance and clear stopping/verification conditions."
+        }
+      }
+    ],
+    "assumptions": [],
+    "objectives": [],
+    "excluded_scope": [],
+    "output_format": "Markdown answer with evidence and limitations.",
+    "inferred_request": false
+  },
+  "extractions": [
+    {
+      "source_id": "SRC1",
+      "units": [
+        {
+          "id": "U1",
+          "origin": "response",
+          "kind": "recommendation",
+          "statement": "Centralize every decision to maximize consistent policy.",
+          "epistemic_type": "judgment",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC1",
+              "start": 0,
+              "end": 56,
+              "quote": "Centralize every decision to maximize consistent policy."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    },
+    {
+      "source_id": "SRC2",
+      "units": [
+        {
+          "id": "U2",
+          "origin": "response",
+          "kind": "recommendation",
+          "statement": "Delegate every decision to local teams to maximize delivery autonomy.",
+          "epistemic_type": "judgment",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC2",
+              "start": 0,
+              "end": 69,
+              "quote": "Delegate every decision to local teams to maximize delivery autonomy."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    }
+  ],
+  "alignment": {
+    "clusters": [
+      {
+        "id": "CL1",
+        "topic": "R1",
+        "unit_ids": [
+          "U1",
+          "U2"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "REL1",
+        "cluster_id": "CL1",
+        "left_id": "U1",
+        "right_id": "U2",
+        "kind": "tradeoff",
+        "conflict_type": "none",
+        "certainty": "clear",
+        "rationale": "The relation follows the explicit supplied scope and propositions."
+      }
+    ],
+    "alignment_limitations": []
+  },
+  "resolutions": [
+    {
+      "cluster_id": "CL1",
+      "action": "conditionalize",
+      "disposition": {
+        "accepted_ids": [],
+        "rejected_ids": [
+          "U1",
+          "U2"
+        ],
+        "conditional": [
+          {
+            "unit_id": "U3",
+            "condition": "A pilot demonstrates enforceable common policy.",
+            "residual_uncertainty": "Operational feasibility of the shared-policy/local-delivery design requires a pilot."
+          }
+        ],
+        "unresolved_ids": []
+      },
+      "new_units": [
+        {
+          "id": "U3",
+          "origin": "generated",
+          "kind": "recommendation",
+          "statement": "If a pilot demonstrates enforceable common policy, centralize policy decisions and delegate implementation within those boundaries.",
+          "epistemic_type": "judgment",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1",
+            "R2"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [],
+          "derivation_summary": "New contribution authored from the request and adjudicated context; fixture content only.",
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "evidence": [],
+      "evidence_links": [],
+      "rationale": "Authored fixture decision: retain only the compatible and supported contribution; rejected alternatives are not restored.",
+      "residual_uncertainties": [],
+      "diagnostic_question": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "strong",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "discovery": {
+    "gaps": [],
+    "new_units": [],
+    "evidence": [],
+    "evidence_links": [],
+    "insights": [],
+    "disposition": {
+      "accepted_ids": [],
+      "rejected_ids": [],
+      "conditional": [],
+      "unresolved_ids": []
+    },
+    "independent_scan_summary": "Checked the original requirements, assumptions, risks, and action boundary independently of source agreement."
+  },
+  "plan": {
+    "thesis": "Use the supported, compatible contributions and preserve material limits.",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "purpose": "Answer the original request.",
+        "unit_ids": [
+          "U3"
+        ],
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ]
+      }
+    ],
+    "included_unit_ids": [
+      "U3"
+    ],
+    "excluded_units": [],
+    "uncertainties_to_disclose": [
+      "Operational feasibility of the shared-policy/local-delivery design requires a pilot."
+    ],
+    "recommendation_status": "conditional"
+  },
+  "candidate": {
+    "title": "Synthesized answer",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "text": "If a pilot demonstrates enforceable common policy, centralize policy decisions and delegate implementation within those boundaries.",
+        "assertions": [
+          {
+            "id": "A1",
+            "text": "If a pilot demonstrates enforceable common policy, centralize policy decisions and delegate implementation within those boundaries.",
+            "unit_ids": [
+              "U3"
+            ],
+            "evidence_ids": [],
+            "kind": "recommendation",
+            "conditional": true
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Operational feasibility of the shared-policy/local-delivery design requires a pilot."
+    ]
+  },
+  "review": {
+    "reviewer_context": "same_context",
+    "identity_blinded": false,
+    "order_swapped": true,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "pass",
+        "section_ids": [
+          "S1"
+        ],
+        "rationale": "The candidate explicitly addresses this requirement in the authored fixture."
+      },
+      {
+        "requirement_id": "R2",
+        "status": "pass",
+        "section_ids": [
+          "S1"
+        ],
+        "rationale": "The candidate explicitly addresses this requirement in the authored fixture."
+      }
+    ],
+    "scores": [
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q1",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q2",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q1",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q2",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q1",
+        "score": 4,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q2",
+        "score": 4,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      }
+    ],
+    "checks": [
+      {
+        "name": "coverage_regression",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "contradictions",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "evidence_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "uncertainty_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "traceability",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "coherence",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "unsupported_new_claims",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "dependency_compatibility",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      }
+    ],
+    "material_improvements": [
+      "The result combines useful coverage or corrects the specific defect."
+    ],
+    "regressions": [],
+    "comparison": "improved",
+    "revision_instructions": [],
+    "limitations": []
+  },
+  "history": [],
+  "status": "completed_qualified",
+  "failure_attempts": {},
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-09-15T00:59:11.610640+00:00",
+      "task_id": "specify-0-0-r0",
+      "stage": "specify",
+      "result_sha256": "42c5985bf3597e37dd7e14f0119c07d43ce8d5089e347c1297e10bd662034b12",
+      "state_sha256": "e39d37d7986f87d71f28814495e07df3bf430fe8b7e767a23cba365a29987e5f"
+    },
+    {
+      "seq": 2,
+      "at": "2026-09-15T00:59:11.615947+00:00",
+      "task_id": "extract-0-0-r0",
+      "stage": "extract",
+      "result_sha256": "b5a4d16cd49d15bbb78db2ac87d1028a1a426351c20b670248a4aaebf7af7c58",
+      "state_sha256": "2dbb604d58b3065f16b6a294e0574040675ef4343974f8eef1e135bdffc74da5"
+    },
+    {
+      "seq": 3,
+      "at": "2026-09-15T00:59:11.622286+00:00",
+      "task_id": "extract-1-0-r0",
+      "stage": "extract",
+      "result_sha256": "128d7f5a78d903092bd26ac5e64cef0e02e06414c92f17c9b70f9ac02e452288",
+      "state_sha256": "3c06b714cfea232c893f8e369f7a6878d4d7074dd772957993680fe944e3c32f"
+    },
+    {
+      "seq": 4,
+      "at": "2026-09-15T00:59:11.629259+00:00",
+      "task_id": "align-2-0-r0",
+      "stage": "align",
+      "result_sha256": "a7dd6d9247f78a32bb84f0abdb6b18603f5c119009bd2f9c357ad333d60e94a4",
+      "state_sha256": "9a6225bdb82225083cefb28e0edf9b2ff15c04868dcbf5e98bfcef578b7476cd"
+    },
+    {
+      "seq": 5,
+      "at": "2026-09-15T00:59:11.637072+00:00",
+      "task_id": "resolve-2-0-r0",
+      "stage": "resolve",
+      "result_sha256": "864611ab754dab4475d9258aeb07395af3b7c8bbd885306f8e2524311bd24265",
+      "state_sha256": "a43a9d19cca8f4442fa8c695a7538f332c9e1735f59f0fcf890e4c7dec654ee0"
+    },
+    {
+      "seq": 6,
+      "at": "2026-09-15T00:59:11.646309+00:00",
+      "task_id": "discover-2-1-r0",
+      "stage": "discover",
+      "result_sha256": "f59ab1a33f0f8b3e6ca406caa537882ef5829297c8bc1a353dbc33b9b743ef1f",
+      "state_sha256": "933cc6f625e2f17891e0003fe3b0ade49f6820784e4b477e800879f077836c54"
+    },
+    {
+      "seq": 7,
+      "at": "2026-09-15T00:59:11.655827+00:00",
+      "task_id": "plan-2-1-r0",
+      "stage": "plan",
+      "result_sha256": "3699861e7a0441320780601615e999fcbc2472f7e31afff9b48dff9f977164be",
+      "state_sha256": "5b0ef6281f06109734d1e0e6c46d7486bcd32ecf4b8d229066185fbe627e2cfb"
+    },
+    {
+      "seq": 8,
+      "at": "2026-09-15T00:59:11.665957+00:00",
+      "task_id": "compose-2-1-r0",
+      "stage": "compose",
+      "result_sha256": "67d31261ffa4659eb72ac65f8d77a71b1cebf6e7304440eb7941cf69962a5d01",
+      "state_sha256": "3f13be9ba3abed93f0fee26480bd32d12ec2e2e09a715b624ba8d3fd59bd4a5a"
+    },
+    {
+      "seq": 9,
+      "at": "2026-09-15T00:59:11.677340+00:00",
+      "task_id": "critique-2-1-r0",
+      "stage": "critique",
+      "result_sha256": "05e88c28f13d7e856f9fe570543d2648e4e6c6b4a86be9ab944e99b95ffb7ba4",
+      "state_sha256": "5c83237fe7b926dde1a1e1630b7bb228ae7f406aab26ac1eeec06f432bbcf64e"
+    }
+  ]
+}

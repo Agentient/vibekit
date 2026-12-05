@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "example-replace-me",
+  "request": "Recommend a rollout that limits exposure, detects failures, and includes a rollback path.",
+  "responses": [
+    {
+      "id": "SRC1",
+      "label": "SRC1",
+      "text": "Release to a small pilot before a broad rollout.",
+      "kind": "response",
+      "as_of": null
+    },
+    {
+      "id": "SRC2",
+      "label": "SRC2",
+      "text": "Log failures and stop the rollout when acceptance checks fail.",
+      "kind": "response",
+      "as_of": null
+    }
+  ],
+  "context_sources": [],
+  "policy": {
+    "mode": "standard",
+    "as_of": "2026-09-14",
+    "stakes": "normal",
+    "research": "provided_only",
+    "max_revisions": 2,
+    "max_units_per_source": 120,
+    "max_clusters": 200,
+    "max_evidence_items": 80,
+    "max_schema_retries": 2,
+    "critic_context": "same_context"
+  }
+}

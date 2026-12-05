@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "heuristic_not_probability": true,
+  "stage_order": [
+    "specify",
+    "extract",
+    "align",
+    "resolve",
+    "discover",
+    "plan",
+    "compose",
+    "critique"
+  ],
+  "conflict_routes": {
+    "factual": "evidence",
+    "quantitative": "quantitative",
+    "logical": "logical",
+    "assumption": "assumptions",
+    "definition": "normalize",
+    "scope": "normalize",
+    "temporal": "normalize",
+    "objective": "tradeoff",
+    "normative": "tradeoff",
+    "methodological": "methods",
+    "framing": "framing"
+  },
+  "priority": {
+    "critical": 1.0,
+    "high": 0.75,
+    "medium": 0.4,
+    "low": 0.15
+  },
+  "readiness_components": {
+    "support_level": {
+      "strong": 1.0,
+      "moderate": 0.6,
+      "weak": 0.25,
+      "absent": 0.0,
+      "mixed": 0.2,
+      "not_applicable": 0.5
+    },
+    "applicability": {
+      "direct": 1.0,
+      "conditional": 0.5,
+      "unclear": 0.0,
+      "out_of_scope": 0.0
+    },
+    "assumption_status": {
+      "established": 1.0,
+      "unverified": 0.25,
+      "contradicted": 0.0,
+      "not_applicable": 1.0
+    }
+  },
+  "readiness_weights": {
+    "support_level": 0.5,
+    "applicability": 0.3,
+    "assumption_status": 0.2
+  },
+  "critical_score_regression_tolerance": 0.0,
+  "confidence_policy": "No probability of correctness is computed. Readiness is a workload-priority heuristic only; it cannot satisfy an evidence gate.",
+  "checks": [
+    "coverage_regression",
+    "contradictions",
+    "evidence_integrity",
+    "uncertainty_integrity",
+    "traceability",
+    "coherence",
+    "unsupported_new_claims",
+    "dependency_compatibility"
+  ]
+}

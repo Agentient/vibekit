@@ -1,0 +1,9 @@
+{
+  "name": "vk-design",
+  "version": "2.0.0",
+  "description": "Design: object-oriented UX (OOUX/ORCA) to structure a product around its objects.",
+  "author": {
+    "name": "Agentient"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Synthesized answer",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Recommendation",
+      "text": "Use a small pilot.\n\nMonitor failure rates.\n\nPrepare a tested rollback path.",
+      "assertions": [
+        {
+          "id": "A1",
+          "text": "Use a small pilot.",
+          "unit_ids": [
+            "U1"
+          ],
+          "evidence_ids": [],
+          "kind": "recommendation",
+          "conditional": false
+        },
+        {
+          "id": "A2",
+          "text": "Monitor failure rates.",
+          "unit_ids": [
+            "U2"
+          ],
+          "evidence_ids": [],
+          "kind": "recommendation",
+          "conditional": false
+        },
+        {
+          "id": "A3",
+          "text": "Prepare a tested rollback path.",
+          "unit_ids": [
+            "U3"
+          ],
+          "evidence_ids": [],
+          "kind": "recommendation",
+          "conditional": false
+        }
+      ]
+    }
+  ],
+  "limitations": []
+}

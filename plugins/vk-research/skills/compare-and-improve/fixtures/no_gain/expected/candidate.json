@@ -1,0 +1,23 @@
+{
+  "title": "Synthesized answer",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Recommendation",
+      "text": "Write one acceptance test for the requested behavior.",
+      "assertions": [
+        {
+          "id": "A1",
+          "text": "Write one acceptance test for the requested behavior.",
+          "unit_ids": [
+            "U1"
+          ],
+          "evidence_ids": [],
+          "kind": "recommendation",
+          "conditional": false
+        }
+      ]
+    }
+  ],
+  "limitations": []
+}

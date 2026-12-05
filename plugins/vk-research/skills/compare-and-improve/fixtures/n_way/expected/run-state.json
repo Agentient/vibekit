@@ -1,0 +1,554 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-n_way",
+  "input_sha256": "40fc230ea526dc114225ed882b9020173c2ed8fdc58b0a6ff93f429d5eb39297",
+  "stage": "done",
+  "source_index": 3,
+  "cluster_index": 1,
+  "revision_round": 0,
+  "contract": {
+    "objective": "Combine three compatible contributions.",
+    "decision_statement": null,
+    "audience": "A technical reviewer",
+    "requirements": [
+      {
+        "id": "R1",
+        "statement": "Include pilot, monitoring, and rollback.",
+        "origin": "explicit",
+        "basis": "Stated in the original request.",
+        "necessity": "must",
+        "importance": "high",
+        "acceptance_test": "The answer explicitly addresses: Include pilot, monitoring, and rollback."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "Q1",
+        "name": "request_fidelity",
+        "weight": 0.6,
+        "critical": true,
+        "anchors": {
+          "0": "Does not answer the request.",
+          "1": "Addresses a small part.",
+          "2": "Partial answer with a material omission.",
+          "3": "Meets the main request with a minor omission.",
+          "4": "Meets every explicit request element."
+        }
+      },
+      {
+        "id": "Q2",
+        "name": "decision_usefulness",
+        "weight": 0.4,
+        "critical": false,
+        "anchors": {
+          "0": "No usable decision guidance.",
+          "1": "Vague direction only.",
+          "2": "Some concrete guidance, with substantial gaps.",
+          "3": "Actionable guidance with stated limits.",
+          "4": "Actionable, coherent guidance and clear stopping/verification conditions."
+        }
+      }
+    ],
+    "assumptions": [],
+    "objectives": [],
+    "excluded_scope": [],
+    "output_format": "Markdown answer with evidence and limitations.",
+    "inferred_request": false
+  },
+  "extractions": [
+    {
+      "source_id": "SRC1",
+      "units": [
+        {
+          "id": "U1",
+          "origin": "response",
+          "kind": "recommendation",
+          "statement": "Use a small pilot.",
+          "epistemic_type": "judgment",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC1",
+              "start": 0,
+              "end": 18,
+              "quote": "Use a small pilot."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    },
+    {
+      "source_id": "SRC2",
+      "units": [
+        {
+          "id": "U2",
+          "origin": "response",
+          "kind": "recommendation",
+          "statement": "Monitor failure rates.",
+          "epistemic_type": "judgment",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC2",
+              "start": 0,
+              "end": 22,
+              "quote": "Monitor failure rates."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    },
+    {
+      "source_id": "SRC3",
+      "units": [
+        {
+          "id": "U3",
+          "origin": "response",
+          "kind": "recommendation",
+          "statement": "Prepare a tested rollback path.",
+          "epistemic_type": "judgment",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC3",
+              "start": 0,
+              "end": 31,
+              "quote": "Prepare a tested rollback path."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    }
+  ],
+  "alignment": {
+    "clusters": [
+      {
+        "id": "CL1",
+        "topic": "R1",
+        "unit_ids": [
+          "U1",
+          "U2",
+          "U3"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "REL1",
+        "cluster_id": "CL1",
+        "left_id": "U1",
+        "right_id": "U2",
+        "kind": "complementary",
+        "conflict_type": "none",
+        "certainty": "clear",
+        "rationale": "The relation follows the explicit supplied scope and propositions."
+      },
+      {
+        "id": "REL2",
+        "cluster_id": "CL1",
+        "left_id": "U2",
+        "right_id": "U3",
+        "kind": "complementary",
+        "conflict_type": "none",
+        "certainty": "clear",
+        "rationale": "The relation follows the explicit supplied scope and propositions."
+      }
+    ],
+    "alignment_limitations": []
+  },
+  "resolutions": [
+    {
+      "cluster_id": "CL1",
+      "action": "combine",
+      "disposition": {
+        "accepted_ids": [
+          "U1",
+          "U2",
+          "U3"
+        ],
+        "rejected_ids": [],
+        "conditional": [],
+        "unresolved_ids": []
+      },
+      "new_units": [],
+      "evidence": [],
+      "evidence_links": [],
+      "rationale": "Authored fixture decision: retain only the compatible and supported contribution; rejected alternatives are not restored.",
+      "residual_uncertainties": [],
+      "diagnostic_question": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "strong",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "discovery": {
+    "gaps": [],
+    "new_units": [],
+    "evidence": [],
+    "evidence_links": [],
+    "insights": [],
+    "disposition": {
+      "accepted_ids": [],
+      "rejected_ids": [],
+      "conditional": [],
+      "unresolved_ids": []
+    },
+    "independent_scan_summary": "Checked the original requirements, assumptions, risks, and action boundary independently of source agreement."
+  },
+  "plan": {
+    "thesis": "Use the supported, compatible contributions and preserve material limits.",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "purpose": "Answer the original request.",
+        "unit_ids": [
+          "U1",
+          "U2",
+          "U3"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "included_unit_ids": [
+      "U1",
+      "U2",
+      "U3"
+    ],
+    "excluded_units": [],
+    "uncertainties_to_disclose": [],
+    "recommendation_status": "actionable"
+  },
+  "candidate": {
+    "title": "Synthesized answer",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "text": "Use a small pilot.\n\nMonitor failure rates.\n\nPrepare a tested rollback path.",
+        "assertions": [
+          {
+            "id": "A1",
+            "text": "Use a small pilot.",
+            "unit_ids": [
+              "U1"
+            ],
+            "evidence_ids": [],
+            "kind": "recommendation",
+            "conditional": false
+          },
+          {
+            "id": "A2",
+            "text": "Monitor failure rates.",
+            "unit_ids": [
+              "U2"
+            ],
+            "evidence_ids": [],
+            "kind": "recommendation",
+            "conditional": false
+          },
+          {
+            "id": "A3",
+            "text": "Prepare a tested rollback path.",
+            "unit_ids": [
+              "U3"
+            ],
+            "evidence_ids": [],
+            "kind": "recommendation",
+            "conditional": false
+          }
+        ]
+      }
+    ],
+    "limitations": []
+  },
+  "review": {
+    "reviewer_context": "same_context",
+    "identity_blinded": false,
+    "order_swapped": true,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "pass",
+        "section_ids": [
+          "S1"
+        ],
+        "rationale": "The candidate explicitly addresses this requirement in the authored fixture."
+      }
+    ],
+    "scores": [
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q1",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q2",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q1",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q2",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC3",
+        "criterion_id": "Q1",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC3",
+        "criterion_id": "Q2",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q1",
+        "score": 4,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q2",
+        "score": 4,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      }
+    ],
+    "checks": [
+      {
+        "name": "coverage_regression",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "contradictions",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "evidence_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "uncertainty_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "traceability",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "coherence",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "unsupported_new_claims",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "dependency_compatibility",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      }
+    ],
+    "material_improvements": [
+      "The result combines useful coverage or corrects the specific defect."
+    ],
+    "regressions": [],
+    "comparison": "improved",
+    "revision_instructions": [],
+    "limitations": []
+  },
+  "history": [],
+  "status": "completed_qualified",
+  "failure_attempts": {},
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-09-15T00:59:11.816781+00:00",
+      "task_id": "specify-0-0-r0",
+      "stage": "specify",
+      "result_sha256": "83bf93a90fe7ba88148d3a0a86f2f5fb2ba80001c849e1c06968f7a0a8bea53f",
+      "state_sha256": "800bf2786c10d91741aed9e9d19a632cdeac3a6ed5414effd49571f30281c337"
+    },
+    {
+      "seq": 2,
+      "at": "2026-09-15T00:59:11.821523+00:00",
+      "task_id": "extract-0-0-r0",
+      "stage": "extract",
+      "result_sha256": "715f6aac59b19866f0091cb74640545290b361e8e8ce3e9f193bc784c03bb175",
+      "state_sha256": "36c5c671f64611d4e1130bbe99fee44fb9c11a29c6ec34fba9dd2e14cf2d0991"
+    },
+    {
+      "seq": 3,
+      "at": "2026-09-15T00:59:11.827515+00:00",
+      "task_id": "extract-1-0-r0",
+      "stage": "extract",
+      "result_sha256": "14635f15c3597427f9684a894d9339361186ce981055f0eeeac7c4834989e3de",
+      "state_sha256": "d772d41eed6d7bc4786d75628428043a32189864ed88af033bbdf87cf05b8785"
+    },
+    {
+      "seq": 4,
+      "at": "2026-09-15T00:59:11.834558+00:00",
+      "task_id": "extract-2-0-r0",
+      "stage": "extract",
+      "result_sha256": "913dcd666d5c89fabf9c358d7fb273435af879e8ac9ae1eeace7dc3f22fe9824",
+      "state_sha256": "5cc98934d98c948348df16f8c6ab4764730a8c9c69c3d2710f4bbc7179cf6799"
+    },
+    {
+      "seq": 5,
+      "at": "2026-09-15T00:59:11.846206+00:00",
+      "task_id": "align-3-0-r0",
+      "stage": "align",
+      "result_sha256": "45137fbeb7f5d19027c38ce565e1d44944a37c1180cef457bec9cc82223b582c",
+      "state_sha256": "81f655ebe806bf7111ef9286f9a707390fb9c24474f0890f78679d604b952608"
+    },
+    {
+      "seq": 6,
+      "at": "2026-09-15T00:59:11.855618+00:00",
+      "task_id": "resolve-3-0-r0",
+      "stage": "resolve",
+      "result_sha256": "51bb2de918c8dd9166bc71d47309e13ea03547a4acb42e7f025c5b1f986c48ba",
+      "state_sha256": "b083a1cca8adb92930ee3663c2be34906842bf73bd9a0d03a10817fefa1da808"
+    },
+    {
+      "seq": 7,
+      "at": "2026-09-15T00:59:11.865595+00:00",
+      "task_id": "discover-3-1-r0",
+      "stage": "discover",
+      "result_sha256": "9bcdf9d1d8834f0d9d6e9ad0fe1d8f2fa0e23429f01f0967a1c350eb3a603267",
+      "state_sha256": "c3cf3fe86c0513d444c3034c8ec21a42352370f78d340eb48563df3060372fc1"
+    },
+    {
+      "seq": 8,
+      "at": "2026-09-15T00:59:11.875403+00:00",
+      "task_id": "plan-3-1-r0",
+      "stage": "plan",
+      "result_sha256": "decac164573efe40a6eaf0b408b4a502fdfd4b78bc2f647cf6cce796b91cde9c",
+      "state_sha256": "1e00fd84b3cc989ac7d8a76c963c534ab35155f92c46c57d7ed4acc5a107df36"
+    },
+    {
+      "seq": 9,
+      "at": "2026-09-15T00:59:11.886199+00:00",
+      "task_id": "compose-3-1-r0",
+      "stage": "compose",
+      "result_sha256": "e0a6831c7edf26fbfbf61edab794f6e16e5f397cf5a61644f94b4c88cf887f0c",
+      "state_sha256": "b3ac501a12c4277c764e901f90a276573574bc09c8a435a99b2db4aff950a31d"
+    },
+    {
+      "seq": 10,
+      "at": "2026-09-15T00:59:11.898055+00:00",
+      "task_id": "critique-3-1-r0",
+      "stage": "critique",
+      "result_sha256": "6c17845cd9abc25d952a87ed06d01859756b125dca1c0346a7d917350cce2120",
+      "state_sha256": "5e119f4ae6f375d28392d6cc750e9a7061936a7a2f55c64a08d837756cf3742f"
+    }
+  ]
+}

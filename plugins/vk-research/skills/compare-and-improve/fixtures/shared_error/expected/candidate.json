@@ -1,0 +1,25 @@
+{
+  "title": "Synthesized answer",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Recommendation",
+      "text": "Seven groups of eight contain 56 items: 7 × 8 = 56. [E1]",
+      "assertions": [
+        {
+          "id": "A1",
+          "text": "Seven groups of eight contain 56 items: 7 × 8 = 56. [E1]",
+          "unit_ids": [
+            "U3"
+          ],
+          "evidence_ids": [
+            "E1"
+          ],
+          "kind": "fact",
+          "conditional": false
+        }
+      ]
+    }
+  ],
+  "limitations": []
+}

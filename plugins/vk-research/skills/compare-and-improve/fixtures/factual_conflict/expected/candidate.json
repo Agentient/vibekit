@@ -1,0 +1,25 @@
+{
+  "title": "Synthesized answer",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Recommendation",
+      "text": "The supplied fictional Nimbus v1 specification allows a maximum of 3 retries. [E1]",
+      "assertions": [
+        {
+          "id": "A1",
+          "text": "The supplied fictional Nimbus v1 specification allows a maximum of 3 retries. [E1]",
+          "unit_ids": [
+            "U1"
+          ],
+          "evidence_ids": [
+            "E1"
+          ],
+          "kind": "fact",
+          "conditional": false
+        }
+      ]
+    }
+  ],
+  "limitations": []
+}

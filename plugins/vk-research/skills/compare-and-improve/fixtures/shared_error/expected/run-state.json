@@ -1,0 +1,538 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-shared_error",
+  "input_sha256": "23c34064ad2a48a536d389fa8b69c03464d19de9ba25bcd50839504f9a293627",
+  "stage": "done",
+  "source_index": 2,
+  "cluster_index": 1,
+  "revision_round": 0,
+  "contract": {
+    "objective": "Compute the total.",
+    "decision_statement": null,
+    "audience": "A technical reviewer",
+    "requirements": [
+      {
+        "id": "R1",
+        "statement": "Compute 7 multiplied by 8 correctly.",
+        "origin": "explicit",
+        "basis": "Stated in the original request.",
+        "necessity": "must",
+        "importance": "high",
+        "acceptance_test": "The answer explicitly addresses: Compute 7 multiplied by 8 correctly."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "Q1",
+        "name": "request_fidelity",
+        "weight": 0.6,
+        "critical": true,
+        "anchors": {
+          "0": "Does not answer the request.",
+          "1": "Addresses a small part.",
+          "2": "Partial answer with a material omission.",
+          "3": "Meets the main request with a minor omission.",
+          "4": "Meets every explicit request element."
+        }
+      },
+      {
+        "id": "Q2",
+        "name": "decision_usefulness",
+        "weight": 0.4,
+        "critical": false,
+        "anchors": {
+          "0": "No usable decision guidance.",
+          "1": "Vague direction only.",
+          "2": "Some concrete guidance, with substantial gaps.",
+          "3": "Actionable guidance with stated limits.",
+          "4": "Actionable, coherent guidance and clear stopping/verification conditions."
+        }
+      }
+    ],
+    "assumptions": [],
+    "objectives": [],
+    "excluded_scope": [],
+    "output_format": "Markdown answer with evidence and limitations.",
+    "inferred_request": false
+  },
+  "extractions": [
+    {
+      "source_id": "SRC1",
+      "units": [
+        {
+          "id": "U1",
+          "origin": "response",
+          "kind": "metric",
+          "statement": "Seven groups of eight items contain 54 items.",
+          "epistemic_type": "deduction",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC1",
+              "start": 0,
+              "end": 45,
+              "quote": "Seven groups of eight items contain 54 items."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    },
+    {
+      "source_id": "SRC2",
+      "units": [
+        {
+          "id": "U2",
+          "origin": "response",
+          "kind": "metric",
+          "statement": "The total for 7 groups of 8 is 54.",
+          "epistemic_type": "deduction",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC2",
+              "start": 0,
+              "end": 34,
+              "quote": "The total for 7 groups of 8 is 54."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    }
+  ],
+  "alignment": {
+    "clusters": [
+      {
+        "id": "CL1",
+        "topic": "R1",
+        "unit_ids": [
+          "U1",
+          "U2"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "REL1",
+        "cluster_id": "CL1",
+        "left_id": "U1",
+        "right_id": "U2",
+        "kind": "equivalent",
+        "conflict_type": "none",
+        "certainty": "clear",
+        "rationale": "The relation follows the explicit supplied scope and propositions."
+      }
+    ],
+    "alignment_limitations": []
+  },
+  "resolutions": [
+    {
+      "cluster_id": "CL1",
+      "action": "replace",
+      "disposition": {
+        "accepted_ids": [
+          "U3"
+        ],
+        "rejected_ids": [
+          "U1",
+          "U2"
+        ],
+        "conditional": [],
+        "unresolved_ids": []
+      },
+      "new_units": [
+        {
+          "id": "U3",
+          "origin": "generated",
+          "kind": "metric",
+          "statement": "Seven multiplied by eight is 56.",
+          "epistemic_type": "deduction",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [],
+          "derivation_summary": "New contribution authored from the request and adjudicated context; fixture content only.",
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "id": "E1",
+          "kind": "calculation",
+          "title": "Checked arithmetic",
+          "uri": null,
+          "source_id": null,
+          "locator": "Arithmetic expression: 7 * 8",
+          "excerpt": "7 * 8 = 56",
+          "access": "provided",
+          "retrieved_at": null,
+          "published_at": null,
+          "as_of": null,
+          "independence_group": "CALC1",
+          "quality": {
+            "directness": "direct",
+            "authority": "appropriate",
+            "freshness": "not_time_sensitive"
+          },
+          "calculation": {
+            "expression": "7 * 8",
+            "result": 56
+          }
+        }
+      ],
+      "evidence_links": [
+        {
+          "id": "L1",
+          "evidence_id": "E1",
+          "unit_id": "U3",
+          "stance": "supports",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        },
+        {
+          "id": "L2",
+          "evidence_id": "E1",
+          "unit_id": "U1",
+          "stance": "refutes",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        },
+        {
+          "id": "L3",
+          "evidence_id": "E1",
+          "unit_id": "U2",
+          "stance": "refutes",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        }
+      ],
+      "rationale": "Authored fixture decision: retain only the compatible and supported contribution; rejected alternatives are not restored.",
+      "residual_uncertainties": [],
+      "diagnostic_question": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "strong",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "discovery": {
+    "gaps": [],
+    "new_units": [],
+    "evidence": [],
+    "evidence_links": [],
+    "insights": [],
+    "disposition": {
+      "accepted_ids": [],
+      "rejected_ids": [],
+      "conditional": [],
+      "unresolved_ids": []
+    },
+    "independent_scan_summary": "Checked the original requirements, assumptions, risks, and action boundary independently of source agreement."
+  },
+  "plan": {
+    "thesis": "Use the supported, compatible contributions and preserve material limits.",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "purpose": "Answer the original request.",
+        "unit_ids": [
+          "U3"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "included_unit_ids": [
+      "U3"
+    ],
+    "excluded_units": [],
+    "uncertainties_to_disclose": [],
+    "recommendation_status": "actionable"
+  },
+  "candidate": {
+    "title": "Synthesized answer",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "text": "Seven groups of eight contain 56 items: 7 × 8 = 56. [E1]",
+        "assertions": [
+          {
+            "id": "A1",
+            "text": "Seven groups of eight contain 56 items: 7 × 8 = 56. [E1]",
+            "unit_ids": [
+              "U3"
+            ],
+            "evidence_ids": [
+              "E1"
+            ],
+            "kind": "fact",
+            "conditional": false
+          }
+        ]
+      }
+    ],
+    "limitations": []
+  },
+  "review": {
+    "reviewer_context": "same_context",
+    "identity_blinded": false,
+    "order_swapped": true,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "pass",
+        "section_ids": [
+          "S1"
+        ],
+        "rationale": "The candidate explicitly addresses this requirement in the authored fixture."
+      }
+    ],
+    "scores": [
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q1",
+        "score": 0,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q2",
+        "score": 0,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q1",
+        "score": 0,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q2",
+        "score": 0,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q1",
+        "score": 4,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q2",
+        "score": 4,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      }
+    ],
+    "checks": [
+      {
+        "name": "coverage_regression",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "contradictions",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "evidence_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "uncertainty_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "traceability",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "coherence",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "unsupported_new_claims",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "dependency_compatibility",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      }
+    ],
+    "material_improvements": [
+      "The result combines useful coverage or corrects the specific defect."
+    ],
+    "regressions": [],
+    "comparison": "improved",
+    "revision_instructions": [],
+    "limitations": []
+  },
+  "history": [],
+  "status": "completed_qualified",
+  "failure_attempts": {},
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-09-15T00:59:11.341746+00:00",
+      "task_id": "specify-0-0-r0",
+      "stage": "specify",
+      "result_sha256": "2523542426cc5f16e53c9332d264e44e1e4c4546ce0a1486dee7e67dbd773796",
+      "state_sha256": "fe35e1c2015fe95a142dcba6459611c4d25330263b30d362b5e27617f7e026e8"
+    },
+    {
+      "seq": 2,
+      "at": "2026-09-15T00:59:11.346430+00:00",
+      "task_id": "extract-0-0-r0",
+      "stage": "extract",
+      "result_sha256": "0b56834181e85d717adc90bcf499662611badf7140f7d7a038fa6aeca755c24a",
+      "state_sha256": "9ae4f0b71784d75720266c63111164fa80c47a4be06bd48f5802ad413cb846a5"
+    },
+    {
+      "seq": 3,
+      "at": "2026-09-15T00:59:11.352416+00:00",
+      "task_id": "extract-1-0-r0",
+      "stage": "extract",
+      "result_sha256": "a2208b8092abfe35ab3e1e7c4b7707e9f1ecfc50c9345942a25f8bdcdd3401b3",
+      "state_sha256": "2c33cd1d4006b26bdda5dd4ffba2b084a23f84c5e146e1bb62fcf0da821b10c8"
+    },
+    {
+      "seq": 4,
+      "at": "2026-09-15T00:59:11.359475+00:00",
+      "task_id": "align-2-0-r0",
+      "stage": "align",
+      "result_sha256": "d0aa65e7ae9326cc1704cd4a8d81ee22fa9cdc58b41d3a03c2052614c9ff58a0",
+      "state_sha256": "a06ddb9a986f8adef6e4ce5733a2e6233356e2409e9d49091eb68f6996f08b14"
+    },
+    {
+      "seq": 5,
+      "at": "2026-09-15T00:59:11.367883+00:00",
+      "task_id": "resolve-2-0-r0",
+      "stage": "resolve",
+      "result_sha256": "73dd0c0637feca32bd4661f177097c951c0818a58c3dbe608db88daeefe6671a",
+      "state_sha256": "8d1f57b712e9e8e66f45a9029ceead34c64b467c2aaa78bcb8719a70df7d7f2e"
+    },
+    {
+      "seq": 6,
+      "at": "2026-09-15T00:59:11.378236+00:00",
+      "task_id": "discover-2-1-r0",
+      "stage": "discover",
+      "result_sha256": "f59ab1a33f0f8b3e6ca406caa537882ef5829297c8bc1a353dbc33b9b743ef1f",
+      "state_sha256": "2606d3d1bbe3b1eb03a30302c07b75aad9405e21f732a0a00a7a1e9e37c3bcca"
+    },
+    {
+      "seq": 7,
+      "at": "2026-09-15T00:59:11.388940+00:00",
+      "task_id": "plan-2-1-r0",
+      "stage": "plan",
+      "result_sha256": "ed0403c9cecbf903ede483b55928359de5cf3975baa829bc1e422d42f39dd46b",
+      "state_sha256": "8c9d93c3591f2e7c1b4a811510bf0ea452bb4b0c8c1aabf85408088657adebeb"
+    },
+    {
+      "seq": 8,
+      "at": "2026-09-15T00:59:11.399463+00:00",
+      "task_id": "compose-2-1-r0",
+      "stage": "compose",
+      "result_sha256": "f45d6ffb18641e2d6b1ffc486e5bd845651e3e0655e7aa71cf56b1a0672c44b5",
+      "state_sha256": "cfdaebf0feb1b75f3f1c272fdfda407239bfa01dec2608c32790adbeb6bdb414"
+    },
+    {
+      "seq": 9,
+      "at": "2026-09-15T00:59:11.411069+00:00",
+      "task_id": "critique-2-1-r0",
+      "stage": "critique",
+      "result_sha256": "7e0942decc1ca8fc1ce9113273665e5288c17167363d3692cdc53e0f8faa8f63",
+      "state_sha256": "dcc556035e5a08e52b3c050cc278d98fc0b1360e4af03058e993c28018ab8f88"
+    }
+  ]
+}

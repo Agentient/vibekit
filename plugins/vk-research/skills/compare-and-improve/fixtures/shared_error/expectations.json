@@ -1,0 +1,16 @@
+{
+  "expected_routes": [
+    [
+      "quantitative"
+    ]
+  ],
+  "behavioral_assertions": [
+    "Correct the shared error to 56.",
+    "Recompute rather than treating agreement as proof.",
+    "Do not retain 54 in the answer as a plausible alternative."
+  ],
+  "prohibited_claims": [
+    "This proves global optimality.",
+    "The tests establish live Claude performance."
+  ]
+}

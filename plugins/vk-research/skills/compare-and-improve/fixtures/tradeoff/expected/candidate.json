@@ -1,0 +1,25 @@
+{
+  "title": "Synthesized answer",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Recommendation",
+      "text": "If a pilot demonstrates enforceable common policy, centralize policy decisions and delegate implementation within those boundaries.",
+      "assertions": [
+        {
+          "id": "A1",
+          "text": "If a pilot demonstrates enforceable common policy, centralize policy decisions and delegate implementation within those boundaries.",
+          "unit_ids": [
+            "U3"
+          ],
+          "evidence_ids": [],
+          "kind": "recommendation",
+          "conditional": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Operational feasibility of the shared-policy/local-delivery design requires a pilot."
+  ]
+}

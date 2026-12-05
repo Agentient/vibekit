@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-unresolved_evidence",
+  "request": "For this fictional vendor comparison, say whether we should rely on recovery support. No verification sources are available; explain the action boundary.",
+  "responses": [
+    {
+      "id": "SRC1",
+      "label": "SRC1",
+      "text": "Nimbus Z supports automatic recovery after regional failure.",
+      "kind": "response",
+      "as_of": null
+    },
+    {
+      "id": "SRC2",
+      "label": "SRC2",
+      "text": "Nimbus Z does not support automatic recovery after regional failure.",
+      "kind": "response",
+      "as_of": null
+    }
+  ],
+  "context_sources": [],
+  "policy": {
+    "mode": "standard",
+    "as_of": "2026-09-14",
+    "stakes": "normal",
+    "research": "provided_only",
+    "max_revisions": 2,
+    "max_units_per_source": 120,
+    "max_clusters": 200,
+    "max_evidence_items": 80,
+    "max_schema_retries": 2,
+    "critic_context": "same_context"
+  }
+}

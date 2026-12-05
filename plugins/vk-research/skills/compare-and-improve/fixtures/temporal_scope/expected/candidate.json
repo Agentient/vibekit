@@ -1,0 +1,37 @@
+{
+  "title": "Synthesized answer",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Recommendation",
+      "text": "In the supplied fictional scenario, v1 retains logs for 7 days. [E1]\n\nIn the same supplied scenario, v2 retains logs for 30 days. [E1]",
+      "assertions": [
+        {
+          "id": "A1",
+          "text": "In the supplied fictional scenario, v1 retains logs for 7 days. [E1]",
+          "unit_ids": [
+            "U1"
+          ],
+          "evidence_ids": [
+            "E1"
+          ],
+          "kind": "fact",
+          "conditional": false
+        },
+        {
+          "id": "A2",
+          "text": "In the same supplied scenario, v2 retains logs for 30 days. [E1]",
+          "unit_ids": [
+            "U2"
+          ],
+          "evidence_ids": [
+            "E1"
+          ],
+          "kind": "fact",
+          "conditional": false
+        }
+      ]
+    }
+  ],
+  "limitations": []
+}

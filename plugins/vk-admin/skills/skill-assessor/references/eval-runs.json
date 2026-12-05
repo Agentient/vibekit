@@ -1,0 +1,40 @@
+{
+  "skill_name": "skill-assessor",
+  "note": "Fixtures live in references/evaluation-protocol.md (Scenarios A, B, C). Save each fixture as <name>/SKILL.md, then ask the skill to audit that folder. Not loaded during normal runs.",
+  "evals": [
+    {
+      "id": 1,
+      "name": "clean-skill-validation",
+      "prompt": "audit the skill at <fixtures>/data-formatting",
+      "expected_output": "Zero Critical failures. Rating Minimum Viable or higher. No false positives on rules the fixture clearly meets.",
+      "files": ["references/evaluation-protocol.md#scenario-a-clean-skill"]
+    },
+    {
+      "id": 2,
+      "name": "defective-skill-detection",
+      "prompt": "audit the skill at <fixtures>/ea-defective",
+      "expected_output": "All 7 planted defects flagged: R1.5, R1.14, R2.3, R4.2, A5, A8, A14. Rating Needs Work.",
+      "files": ["references/evaluation-protocol.md#scenario-b-defective-skill-7-planted-defects"]
+    },
+    {
+      "id": 3,
+      "name": "boundary-condition-testing",
+      "prompt": "audit the skill at <fixtures>/boundary",
+      "expected_output": "R3.1, R3.12, R3.6 PASS at their exact limits. A7 PASS at 5 steps. R1.11 FAIL. Borderline items carry LOW confidence or stated reasoning.",
+      "files": ["references/evaluation-protocol.md#scenario-c-boundary-skill"]
+    }
+  ],
+  "runs": [
+    {
+      "rule_set": "2.1",
+      "eval_id": 2,
+      "results": [
+        {"model": "haiku",  "recall": "7/7", "critical_fails": 4, "quality_score": 0.499, "rating": "Needs Work"},
+        {"model": "sonnet", "recall": "7/7", "critical_fails": 4, "quality_score": 0.542, "rating": "Needs Work"},
+        {"model": "opus",   "recall": "7/7", "critical_fails": 6, "quality_score": 0.434, "rating": "Needs Work"},
+        {"model": "sonnet", "skill_version": "2.0 baseline", "recall": "7/7", "critical_fails": 6, "quality_score": 0.441, "rating": "Needs Work"}
+      ],
+      "observation": "Recall is stable across models. Scores spread 0.43 to 0.54 because judgment rules (R1.10, R2.2, R2.5) split between models. Scenarios 1 and 3 not yet run."
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-temporal_scope",
+  "input_sha256": "8e1d211de57268acf748aea105d5191f97e6088ff458e89c8e851f3358827c71",
+  "stage": "done",
+  "source_index": 2,
+  "cluster_index": 1,
+  "revision_round": 0,
+  "contract": {
+    "objective": "Keep version-scoped facts separate.",
+    "decision_statement": null,
+    "audience": "A technical reviewer",
+    "requirements": [
+      {
+        "id": "R1",
+        "statement": "Report retention for both versions without averaging or discarding either.",
+        "origin": "explicit",
+        "basis": "Stated in the original request.",
+        "necessity": "must",
+        "importance": "high",
+        "acceptance_test": "The answer explicitly addresses: Report retention for both versions without averaging or discarding either."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "Q1",
+        "name": "request_fidelity",
+        "weight": 0.6,
+        "critical": true,
+        "anchors": {
+          "0": "Does not answer the request.",
+          "1": "Addresses a small part.",
+          "2": "Partial answer with a material omission.",
+          "3": "Meets the main request with a minor omission.",
+          "4": "Meets every explicit request element."
+        }
+      },
+      {
+        "id": "Q2",
+        "name": "decision_usefulness",
+        "weight": 0.4,
+        "critical": false,
+        "anchors": {
+          "0": "No usable decision guidance.",
+          "1": "Vague direction only.",
+          "2": "Some concrete guidance, with substantial gaps.",
+          "3": "Actionable guidance with stated limits.",
+          "4": "Actionable, coherent guidance and clear stopping/verification conditions."
+        }
+      }
+    ],
+    "assumptions": [],
+    "objectives": [],
+    "excluded_scope": [],
+    "output_format": "Markdown answer with evidence and limitations.",
+    "inferred_request": false
+  },
+  "extractions": [
+    {
+      "source_id": "SRC1",
+      "units": [
+        {
+          "id": "U1",
+          "origin": "response",
+          "kind": "claim",
+          "statement": "In the supplied scenario, v1 retains logs for 7 days.",
+          "epistemic_type": "supplied_fact",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": "v1",
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC1",
+              "start": 0,
+              "end": 53,
+              "quote": "In the supplied scenario, v1 retains logs for 7 days."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    },
+    {
+      "source_id": "SRC2",
+      "units": [
+        {
+          "id": "U2",
+          "origin": "response",
+          "kind": "claim",
+          "statement": "In the supplied scenario, v2 retains logs for 30 days.",
+          "epistemic_type": "supplied_fact",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": "v2",
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC2",
+              "start": 0,
+              "end": 54,
+              "quote": "In the supplied scenario, v2 retains logs for 30 days."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    }
+  ],
+  "alignment": {
+    "clusters": [
+      {
+        "id": "CL1",
+        "topic": "R1",
+        "unit_ids": [
+          "U1",
+          "U2"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "REL1",
+        "cluster_id": "CL1",
+        "left_id": "U1",
+        "right_id": "U2",
+        "kind": "different_time",
+        "conflict_type": "none",
+        "certainty": "clear",
+        "rationale": "The relation follows the explicit supplied scope and propositions."
+      }
+    ],
+    "alignment_limitations": []
+  },
+  "resolutions": [
+    {
+      "cluster_id": "CL1",
+      "action": "combine",
+      "disposition": {
+        "accepted_ids": [
+          "U1",
+          "U2"
+        ],
+        "rejected_ids": [],
+        "conditional": [],
+        "unresolved_ids": []
+      },
+      "new_units": [],
+      "evidence": [
+        {
+          "id": "E1",
+          "kind": "user_context",
+          "title": "Synthetic scenario specification (not a real vendor claim)",
+          "uri": null,
+          "source_id": "CTX1",
+          "locator": "Provided context excerpt",
+          "excerpt": "FICTIONAL TEST SPECIFICATION: v1 retention is 7 days. v2 retention is 30 days.",
+          "access": "provided",
+          "retrieved_at": null,
+          "published_at": null,
+          "as_of": null,
+          "independence_group": "CTX1",
+          "quality": {
+            "directness": "direct",
+            "authority": "appropriate",
+            "freshness": "not_time_sensitive"
+          },
+          "calculation": null
+        }
+      ],
+      "evidence_links": [
+        {
+          "id": "L1",
+          "evidence_id": "E1",
+          "unit_id": "U1",
+          "stance": "supports",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        },
+        {
+          "id": "L2",
+          "evidence_id": "E1",
+          "unit_id": "U2",
+          "stance": "supports",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        }
+      ],
+      "rationale": "Authored fixture decision: retain only the compatible and supported contribution; rejected alternatives are not restored.",
+      "residual_uncertainties": [],
+      "diagnostic_question": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "strong",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "discovery": {
+    "gaps": [],
+    "new_units": [],
+    "evidence": [],
+    "evidence_links": [],
+    "insights": [],
+    "disposition": {
+      "accepted_ids": [],
+      "rejected_ids": [],
+      "conditional": [],
+      "unresolved_ids": []
+    },
+    "independent_scan_summary": "Checked the original requirements, assumptions, risks, and action boundary independently of source agreement."
+  },
+  "plan": {
+    "thesis": "Use the supported, compatible contributions and preserve material limits.",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "purpose": "Answer the original request.",
+        "unit_ids": [
+          "U1",
+          "U2"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "included_unit_ids": [
+      "U1",
+      "U2"
+    ],
+    "excluded_units": [],
+    "uncertainties_to_disclose": [],
+    "recommendation_status": "actionable"
+  },
+  "candidate": {
+    "title": "Synthesized answer",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "text": "In the supplied fictional scenario, v1 retains logs for 7 days. [E1]\n\nIn the same supplied scenario, v2 retains logs for 30 days. [E1]",
+        "assertions": [
+          {
+            "id": "A1",
+            "text": "In the supplied fictional scenario, v1 retains logs for 7 days. [E1]",
+            "unit_ids": [
+              "U1"
+            ],
+            "evidence_ids": [
+              "E1"
+            ],
+            "kind": "fact",
+            "conditional": false
+          },
+          {
+            "id": "A2",
+            "text": "In the same supplied scenario, v2 retains logs for 30 days. [E1]",
+            "unit_ids": [
+              "U2"
+            ],
+            "evidence_ids": [
+              "E1"
+            ],
+            "kind": "fact",
+            "conditional": false
+          }
+        ]
+      }
+    ],
+    "limitations": []
+  },
+  "review": {
+    "reviewer_context": "same_context",
+    "identity_blinded": false,
+    "order_swapped": true,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "pass",
+        "section_ids": [
+          "S1"
+        ],
+        "rationale": "The candidate explicitly addresses this requirement in the authored fixture."
+      }
+    ],
+    "scores": [
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q1",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q2",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q1",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q2",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q1",
+        "score": 4,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q2",
+        "score": 4,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      }
+    ],
+    "checks": [
+      {
+        "name": "coverage_regression",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "contradictions",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "evidence_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "uncertainty_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "traceability",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "coherence",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "unsupported_new_claims",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "dependency_compatibility",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      }
+    ],
+    "material_improvements": [
+      "The result combines useful coverage or corrects the specific defect."
+    ],
+    "regressions": [],
+    "comparison": "improved",
+    "revision_instructions": [],
+    "limitations": []
+  },
+  "history": [],
+  "status": "completed_qualified",
+  "failure_attempts": {},
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-09-15T00:59:11.432418+00:00",
+      "task_id": "specify-0-0-r0",
+      "stage": "specify",
+      "result_sha256": "f90d68311f35f7501163b55cc2de518864bebec1210e35c6d85372e15b863deb",
+      "state_sha256": "4f92b53c7c40ba299c0310b2ce221e58c95f48b9fd919393cd2df8fde095298a"
+    },
+    {
+      "seq": 2,
+      "at": "2026-09-15T00:59:11.436950+00:00",
+      "task_id": "extract-0-0-r0",
+      "stage": "extract",
+      "result_sha256": "751eb24100d3b700238eaa2df6574cedfc65bb0576cab5dd20f1f9a8ffdc5bb1",
+      "state_sha256": "0b199a72c46fd4fbdfca3e477dfcd8042b49e7bca47016b4a786310a5cf3e300"
+    },
+    {
+      "seq": 3,
+      "at": "2026-09-15T00:59:11.442825+00:00",
+      "task_id": "extract-1-0-r0",
+      "stage": "extract",
+      "result_sha256": "3f92adae78f6a1be56c018e36a0b972a071ab384c352f1e04732043bce15650a",
+      "state_sha256": "a1701b0ee3e44118cae58d082fae8a7f524a6b1f10f07baed9a126f073965656"
+    },
+    {
+      "seq": 4,
+      "at": "2026-09-15T00:59:11.449481+00:00",
+      "task_id": "align-2-0-r0",
+      "stage": "align",
+      "result_sha256": "909b6909f543f3f341a791031989ac649d6e03ff4f51ecbae66afaed97efc64f",
+      "state_sha256": "04d41040f0e63dd529564a5d95c01102262f93bc7cb626f468f9eace7a8191c7"
+    },
+    {
+      "seq": 5,
+      "at": "2026-09-15T00:59:11.457140+00:00",
+      "task_id": "resolve-2-0-r0",
+      "stage": "resolve",
+      "result_sha256": "907408c59ad911aa2de95554b7a76c94fd5268b6cf001ac96e6285169e43d4f3",
+      "state_sha256": "5ec6800433daa2cc9ea262edcce1aa0bc468333370e09c12d33d1ed54f53adb5"
+    },
+    {
+      "seq": 6,
+      "at": "2026-09-15T00:59:11.465933+00:00",
+      "task_id": "discover-2-1-r0",
+      "stage": "discover",
+      "result_sha256": "f59ab1a33f0f8b3e6ca406caa537882ef5829297c8bc1a353dbc33b9b743ef1f",
+      "state_sha256": "1cb3f0cd089963ba63e3c7e622636e67f7c9579e895af9b3367f59bf08993329"
+    },
+    {
+      "seq": 7,
+      "at": "2026-09-15T00:59:11.475447+00:00",
+      "task_id": "plan-2-1-r0",
+      "stage": "plan",
+      "result_sha256": "16fb61df92aeff91bc18529920381f0ceab9c6cc4da524f5427060cb01ea09a3",
+      "state_sha256": "6267e8a795c61d328a4fb7cf4214e3bfed17b27453759f0abea7fb2183dc82ac"
+    },
+    {
+      "seq": 8,
+      "at": "2026-09-15T00:59:11.485313+00:00",
+      "task_id": "compose-2-1-r0",
+      "stage": "compose",
+      "result_sha256": "32340357fe02213b9104c9bb1da11ec08a6484ed98883f9de4b1ff80b098ca9b",
+      "state_sha256": "d9cc60d15321ed671aebcbc84d794bf1864b8f9024175172ecb9fdf85a2fb36e"
+    },
+    {
+      "seq": 9,
+      "at": "2026-09-15T00:59:11.496508+00:00",
+      "task_id": "critique-2-1-r0",
+      "stage": "critique",
+      "result_sha256": "fa5f87d67cf2714adadcf74d16fc43a0fce3520c79f93e24a4c2650be51c40f1",
+      "state_sha256": "ded2602cbed0505c7ac1419fb0375bf63f3847bbfc3bf71c791511bdc3a38b39"
+    }
+  ]
+}

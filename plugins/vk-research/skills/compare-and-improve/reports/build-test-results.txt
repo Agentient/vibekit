@@ -1,0 +1,115 @@
+test_contradicted_assumption_blocks_release (test_skill.AdditionalGuardTests.test_contradicted_assumption_blocks_release) ... ok
+test_critical_unverified_assumption_requires_high_stakes_review (test_skill.AdditionalGuardTests.test_critical_unverified_assumption_requires_high_stakes_review) ... ok
+test_declared_real_isolated_review_can_complete (test_skill.AdditionalGuardTests.test_declared_real_isolated_review_can_complete) ... ok
+test_every_conflict_type_has_executable_route (test_skill.AdditionalGuardTests.test_every_conflict_type_has_executable_route) ... ok
+test_evidence_budget_is_enforced (test_skill.AdditionalGuardTests.test_evidence_budget_is_enforced) ... ok
+test_evidence_citation_prefix_is_enforced (test_skill.AdditionalGuardTests.test_evidence_citation_prefix_is_enforced) ... ok
+test_external_fact_acceptance_requires_accessed_source (test_skill.AdditionalGuardTests.test_external_fact_acceptance_requires_accessed_source) ... ok
+test_known_contradictions_cannot_both_be_accepted (test_skill.AdditionalGuardTests.test_known_contradictions_cannot_both_be_accepted) ... ok
+test_live_eval_cases_are_explicitly_not_run (test_skill.AdditionalGuardTests.test_live_eval_cases_are_explicitly_not_run) ... ok
+test_rejected_unit_cannot_close_a_gap (test_skill.AdditionalGuardTests.test_rejected_unit_cannot_close_a_gap) ... ok
+test_tentative_alignment_adds_normalization (test_skill.AdditionalGuardTests.test_tentative_alignment_adds_normalization) ... ok
+test_unit_budget_is_enforced (test_skill.AdditionalGuardTests.test_unit_budget_is_enforced) ... ok
+test_arithmetic_exponent_limit (test_skill.EvidenceTests.test_arithmetic_exponent_limit) ... ok
+test_arithmetic_function_call_rejected (test_skill.EvidenceTests.test_arithmetic_function_call_rejected) ... ok
+test_direct_refutation_blocks_even_with_support (test_skill.EvidenceTests.test_direct_refutation_blocks_even_with_support) ... ok
+test_executable_uri_rejected (test_skill.EvidenceTests.test_executable_uri_rejected) ... ok
+test_false_calculation_rejected (test_skill.EvidenceTests.test_false_calculation_rejected) ... ok
+test_false_context_quote_rejected (test_skill.EvidenceTests.test_false_context_quote_rejected) ... ok
+test_new_empirical_gap_fill_also_requires_evidence (test_skill.EvidenceTests.test_new_empirical_gap_fill_also_requires_evidence) ... ok
+test_readiness_is_not_truth_gate (test_skill.EvidenceTests.test_readiness_is_not_truth_gate) ... ok
+test_response_cannot_masquerade_as_context_evidence (test_skill.EvidenceTests.test_response_cannot_masquerade_as_context_evidence) ... ok
+test_retrieval_disallowed_in_provided_only (test_skill.EvidenceTests.test_retrieval_disallowed_in_provided_only) ... ok
+test_shared_empirical_agreement_still_routes_to_evidence (test_skill.EvidenceTests.test_shared_empirical_agreement_still_routes_to_evidence) ... ok
+test_stale_evidence_fails_acceptance (test_skill.EvidenceTests.test_stale_evidence_fails_acceptance) ... ok
+test_unavailable_evidence_cannot_claim_retrieved (test_skill.EvidenceTests.test_unavailable_evidence_cannot_claim_retrieved) ... ok
+test_unclear_evidence_applicability_fails_acceptance (test_skill.EvidenceTests.test_unclear_evidence_applicability_fails_acceptance) ... ok
+test_unsupported_fact_cannot_be_accepted (test_skill.EvidenceTests.test_unsupported_fact_cannot_be_accepted) ... ok
+test_valid_arithmetic (test_skill.EvidenceTests.test_valid_arithmetic) ... ok
+test_replay_complementary (test_skill.FixtureReplayTests.test_replay_complementary) ... ok
+test_replay_factual_conflict (test_skill.FixtureReplayTests.test_replay_factual_conflict) ... ok
+test_replay_n_way (test_skill.FixtureReplayTests.test_replay_n_way) ... ok
+test_replay_no_gain (test_skill.FixtureReplayTests.test_replay_no_gain) ... ok
+test_replay_prompt_injection (test_skill.FixtureReplayTests.test_replay_prompt_injection) ... ok
+test_replay_shared_error (test_skill.FixtureReplayTests.test_replay_shared_error) ... ok
+test_replay_temporal_scope (test_skill.FixtureReplayTests.test_replay_temporal_scope) ... ok
+test_replay_tradeoff (test_skill.FixtureReplayTests.test_replay_tradeoff) ... ok
+test_replay_unresolved_evidence (test_skill.FixtureReplayTests.test_replay_unresolved_evidence) ... ok
+test_bad_date_rejected (test_skill.InputIntegrityTests.test_bad_date_rejected) ... ok
+test_candidate_id_reserved (test_skill.InputIntegrityTests.test_candidate_id_reserved) ... ok
+test_compose_packet_uses_plan_not_raw_responses (test_skill.InputIntegrityTests.test_compose_packet_uses_plan_not_raw_responses) ... ok
+test_duplicate_json_key_rejected (test_skill.InputIntegrityTests.test_duplicate_json_key_rejected) ... ok
+test_duplicate_source_ids_rejected (test_skill.InputIntegrityTests.test_duplicate_source_ids_rejected) ... ok
+test_existing_job_directory_not_overwritten (test_skill.InputIntegrityTests.test_existing_job_directory_not_overwritten) ... ok
+test_extra_policy_field_rejected (test_skill.InputIntegrityTests.test_extra_policy_field_rejected) ... ok
+test_extraction_packet_scopes_one_source (test_skill.InputIntegrityTests.test_extraction_packet_scopes_one_source) ... ok
+test_initial_contract_packet_has_no_responses (test_skill.InputIntegrityTests.test_initial_contract_packet_has_no_responses) ... ok
+test_input_snapshot_cannot_change (test_skill.InputIntegrityTests.test_input_snapshot_cannot_change) ... ok
+test_nonfinite_json_rejected (test_skill.InputIntegrityTests.test_nonfinite_json_rejected) ... ok
+test_requires_at_least_two_sources (test_skill.InputIntegrityTests.test_requires_at_least_two_sources) ... ok
+test_stale_submission_rejected (test_skill.InputIntegrityTests.test_stale_submission_rejected) ... ok
+test_state_seal_detects_edit (test_skill.InputIntegrityTests.test_state_seal_detects_edit) ... ok
+test_bad_quote_offsets (test_skill.OntologyTests.test_bad_quote_offsets) ... ok
+test_cluster_omission (test_skill.OntologyTests.test_cluster_omission) ... ok
+test_conflict_requires_type (test_skill.OntologyTests.test_conflict_requires_type) ... ok
+test_dangling_requirement (test_skill.OntologyTests.test_dangling_requirement) ... ok
+test_dependency_cycle (test_skill.OntologyTests.test_dependency_cycle) ... ok
+test_disconnected_n_way_graph (test_skill.OntologyTests.test_disconnected_n_way_graph) ... ok
+test_disposition_cannot_omit_unit (test_skill.OntologyTests.test_disposition_cannot_omit_unit) ... ok
+test_dispositions_do_not_overlap (test_skill.OntologyTests.test_dispositions_do_not_overlap) ... ok
+test_duplicate_unit_ids (test_skill.OntologyTests.test_duplicate_unit_ids) ... ok
+test_generated_origin_required (test_skill.OntologyTests.test_generated_origin_required) ... ok
+test_relation_self_loop (test_skill.OntologyTests.test_relation_self_loop) ... ok
+test_resolved_gap_requires_resolution_unit (test_skill.OntologyTests.test_resolved_gap_requires_resolution_unit) ... ok
+test_unicode_codepoint_offsets (test_skill.OntologyTests.test_unicode_codepoint_offsets) ... ok
+test_weight_sum (test_skill.OntologyTests.test_weight_sum) ... ok
+test_wrong_source_extraction (test_skill.OntologyTests.test_wrong_source_extraction) ... ok
+test_all_document_relative_links_exist (test_skill.PackagingTests.test_all_document_relative_links_exist) ... ok
+test_all_schema_documents_are_valid_draft_2020_12 (test_skill.PackagingTests.test_all_schema_documents_are_valid_draft_2020_12) ... ok
+test_input_template_is_valid (test_skill.PackagingTests.test_input_template_is_valid) ... ok
+test_json_yaml_mirrors (test_skill.PackagingTests.test_json_yaml_mirrors) ... ok
+test_policy_maps_cover_enums (test_skill.PackagingTests.test_policy_maps_cover_enums) ... ok
+test_runtime_has_no_network_or_process_client (test_skill.PackagingTests.test_runtime_has_no_network_or_process_client) ... ok
+test_skill_frontmatter_and_size (test_skill.PackagingTests.test_skill_frontmatter_and_size) ... ok
+test_workflow_prompts_and_routes_exist (test_skill.PackagingTests.test_workflow_prompts_and_routes_exist) ... ok
+test_wrapper_refs_resolve_offline (test_skill.PackagingTests.test_wrapper_refs_resolve_offline) ... ok
+test_candidate_assertion_span_must_be_present (test_skill.SynthesisAndReleaseTests.test_candidate_assertion_span_must_be_present) ... ok
+test_candidate_cannot_cite_unknown_evidence (test_skill.SynthesisAndReleaseTests.test_candidate_cannot_cite_unknown_evidence) ... ok
+test_candidate_cannot_hide_unknown_inline_citation (test_skill.SynthesisAndReleaseTests.test_candidate_cannot_hide_unknown_inline_citation) ... ok
+test_candidate_cannot_lose_conditional_flag (test_skill.SynthesisAndReleaseTests.test_candidate_cannot_lose_conditional_flag) ... ok
+test_candidate_cannot_lose_uncertainty (test_skill.SynthesisAndReleaseTests.test_candidate_cannot_lose_uncertainty) ... ok
+test_candidate_cannot_render_judgment_as_fact (test_skill.SynthesisAndReleaseTests.test_candidate_cannot_render_judgment_as_fact) ... ok
+test_candidate_requires_fact_citation (test_skill.SynthesisAndReleaseTests.test_candidate_requires_fact_citation) ... ok
+test_conditional_premise_cannot_yield_unconditional_plan (test_skill.SynthesisAndReleaseTests.test_conditional_premise_cannot_yield_unconditional_plan) ... ok
+test_critical_regression_blocks_despite_higher_total (test_skill.SynthesisAndReleaseTests.test_critical_regression_blocks_despite_higher_total) ... ok
+test_export_refuses_existing_directory (test_skill.SynthesisAndReleaseTests.test_export_refuses_existing_directory) ... ok
+test_high_stakes_critical_condition_requires_review (test_skill.SynthesisAndReleaseTests.test_high_stakes_critical_condition_requires_review) ... ok
+test_must_cannot_be_waived_by_not_applicable (test_skill.SynthesisAndReleaseTests.test_must_cannot_be_waived_by_not_applicable) ... ok
+test_no_gain_does_not_force_improvement (test_skill.SynthesisAndReleaseTests.test_no_gain_does_not_force_improvement) ... ok
+test_plan_cannot_drop_condition_uncertainty (test_skill.SynthesisAndReleaseTests.test_plan_cannot_drop_condition_uncertainty) ... ok
+test_plan_cannot_include_rejected_unit (test_skill.SynthesisAndReleaseTests.test_plan_cannot_include_rejected_unit) ... ok
+test_plan_dependency_closure (test_skill.SynthesisAndReleaseTests.test_plan_dependency_closure) ... ok
+test_review_cannot_claim_fake_isolation (test_skill.SynthesisAndReleaseTests.test_review_cannot_claim_fake_isolation) ... ok
+test_review_must_cover_all_checks (test_skill.SynthesisAndReleaseTests.test_review_must_cover_all_checks) ... ok
+test_review_must_score_every_source (test_skill.SynthesisAndReleaseTests.test_review_must_score_every_source) ... ok
+test_revision_loop_is_bounded (test_skill.SynthesisAndReleaseTests.test_revision_loop_is_bounded) ... ok
+test_rigorous_mode_blocks_same_context_critic (test_skill.SynthesisAndReleaseTests.test_rigorous_mode_blocks_same_context_critic) ... ok
+test_same_context_review_is_disclosed (test_skill.SynthesisAndReleaseTests.test_same_context_review_is_disclosed) ... ok
+test_schema_retry_budget_is_bounded (test_skill.SynthesisAndReleaseTests.test_schema_retry_budget_is_bounded) ... ok
+test_strict_improvement_needs_concrete_gain (test_skill.SynthesisAndReleaseTests.test_strict_improvement_needs_concrete_gain) ... ok
+test_unresolved_critical_fact_stays_provisional (test_skill.SynthesisAndReleaseTests.test_unresolved_critical_fact_stays_provisional) ... ok
+
+----------------------------------------------------------------------
+Ran 100 tests in 2.347s
+
+OK
+{
+  "tests_run": 100,
+  "passed": 100,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "success": true,
+  "live_model_runs": 0,
+  "cowork_installation_tested": false
+}

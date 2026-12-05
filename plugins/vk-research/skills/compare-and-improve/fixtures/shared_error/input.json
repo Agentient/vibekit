@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-shared_error",
+  "request": "What is the total for seven groups of eight? Check the arithmetic.",
+  "responses": [
+    {
+      "id": "SRC1",
+      "label": "SRC1",
+      "text": "Seven groups of eight items contain 54 items.",
+      "kind": "response",
+      "as_of": null
+    },
+    {
+      "id": "SRC2",
+      "label": "SRC2",
+      "text": "The total for 7 groups of 8 is 54.",
+      "kind": "response",
+      "as_of": null
+    }
+  ],
+  "context_sources": [],
+  "policy": {
+    "mode": "standard",
+    "as_of": "2026-09-14",
+    "stakes": "normal",
+    "research": "provided_only",
+    "max_revisions": 2,
+    "max_units_per_source": 120,
+    "max_clusters": 200,
+    "max_evidence_items": 80,
+    "max_schema_retries": 2,
+    "critic_context": "same_context"
+  }
+}

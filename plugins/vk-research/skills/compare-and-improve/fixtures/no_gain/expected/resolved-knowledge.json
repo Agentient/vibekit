@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-no_gain",
+  "original_request": "Give one practical first step for verifying a requested behavior.",
+  "sources": [
+    {
+      "id": "SRC1",
+      "label": "SRC1",
+      "text": "Write one acceptance test for the requested behavior.",
+      "kind": "response",
+      "as_of": null
+    },
+    {
+      "id": "SRC2",
+      "label": "SRC2",
+      "text": "Write one acceptance test for the requested behavior.",
+      "kind": "response",
+      "as_of": null
+    }
+  ],
+  "policy": {
+    "mode": "standard",
+    "as_of": "2026-09-14",
+    "stakes": "normal",
+    "research": "provided_only",
+    "max_revisions": 2,
+    "max_units_per_source": 120,
+    "max_clusters": 200,
+    "max_evidence_items": 80,
+    "max_schema_retries": 2,
+    "critic_context": "same_context"
+  },
+  "contract": {
+    "objective": "Retain the sufficient answer without forced novelty.",
+    "decision_statement": null,
+    "audience": "A technical reviewer",
+    "requirements": [
+      {
+        "id": "R1",
+        "statement": "Give one actionable verification step.",
+        "origin": "explicit",
+        "basis": "Stated in the original request.",
+        "necessity": "must",
+        "importance": "high",
+        "acceptance_test": "The answer explicitly addresses: Give one actionable verification step."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "Q1",
+        "name": "request_fidelity",
+        "weight": 0.6,
+        "critical": true,
+        "anchors": {
+          "0": "Does not answer the request.",
+          "1": "Addresses a small part.",
+          "2": "Partial answer with a material omission.",
+          "3": "Meets the main request with a minor omission.",
+          "4": "Meets every explicit request element."
+        }
+      },
+      {
+        "id": "Q2",
+        "name": "decision_usefulness",
+        "weight": 0.4,
+        "critical": false,
+        "anchors": {
+          "0": "No usable decision guidance.",
+          "1": "Vague direction only.",
+          "2": "Some concrete guidance, with substantial gaps.",
+          "3": "Actionable guidance with stated limits.",
+          "4": "Actionable, coherent guidance and clear stopping/verification conditions."
+        }
+      }
+    ],
+    "assumptions": [],
+    "objectives": [],
+    "excluded_scope": [],
+    "output_format": "Markdown answer with evidence and limitations.",
+    "inferred_request": false
+  },
+  "units": [
+    {
+      "id": "U1",
+      "origin": "response",
+      "kind": "recommendation",
+      "statement": "Write one acceptance test for the requested behavior.",
+      "epistemic_type": "judgment",
+      "scope": {
+        "population": "The supplied example only",
+        "conditions": [],
+        "timeframe": null,
+        "version": null,
+        "jurisdiction": null
+      },
+      "requirement_ids": [
+        "R1"
+      ],
+      "importance": "high",
+      "assumption_ids": [],
+      "objective_ids": [],
+      "dependency_ids": [],
+      "provenance": [
+        {
+          "source_id": "SRC1",
+          "start": 0,
+          "end": 53,
+          "quote": "Write one acceptance test for the requested behavior."
+        }
+      ],
+      "derivation_summary": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "moderate",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    },
+    {
+      "id": "U2",
+      "origin": "response",
+      "kind": "recommendation",
+      "statement": "Write one acceptance test for the requested behavior.",
+      "epistemic_type": "judgment",
+      "scope": {
+        "population": "The supplied example only",
+        "conditions": [],
+        "timeframe": null,
+        "version": null,
+        "jurisdiction": null
+      },
+      "requirement_ids": [
+        "R1"
+      ],
+      "importance": "high",
+      "assumption_ids": [],
+      "objective_ids": [],
+      "dependency_ids": [],
+      "provenance": [
+        {
+          "source_id": "SRC2",
+          "start": 0,
+          "end": 53,
+          "quote": "Write one acceptance test for the requested behavior."
+        }
+      ],
+      "derivation_summary": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "moderate",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "alignment": {
+    "clusters": [
+      {
+        "id": "CL1",
+        "topic": "R1",
+        "unit_ids": [
+          "U1",
+          "U2"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "REL1",
+        "cluster_id": "CL1",
+        "left_id": "U1",
+        "right_id": "U2",
+        "kind": "equivalent",
+        "conflict_type": "none",
+        "certainty": "clear",
+        "rationale": "The relation follows the explicit supplied scope and propositions."
+      }
+    ],
+    "alignment_limitations": []
+  },
+  "resolutions": [
+    {
+      "cluster_id": "CL1",
+      "action": "accept",
+      "disposition": {
+        "accepted_ids": [
+          "U1"
+        ],
+        "rejected_ids": [
+          "U2"
+        ],
+        "conditional": [],
+        "unresolved_ids": []
+      },
+      "new_units": [],
+      "evidence": [],
+      "evidence_links": [],
+      "rationale": "Retain one equivalent formulation. The second formulation is redundant, not false.",
+      "residual_uncertainties": [],
+      "diagnostic_question": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "strong",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "discovery": {
+    "gaps": [],
+    "new_units": [],
+    "evidence": [],
+    "evidence_links": [],
+    "insights": [],
+    "disposition": {
+      "accepted_ids": [],
+      "rejected_ids": [],
+      "conditional": [],
+      "unresolved_ids": []
+    },
+    "independent_scan_summary": "Checked the original requirements, assumptions, risks, and action boundary independently of source agreement."
+  },
+  "evidence": [],
+  "evidence_links": [],
+  "plan": {
+    "thesis": "Use the supported, compatible contributions and preserve material limits.",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "purpose": "Answer the original request.",
+        "unit_ids": [
+          "U1"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "included_unit_ids": [
+      "U1"
+    ],
+    "excluded_units": [],
+    "uncertainties_to_disclose": [],
+    "recommendation_status": "actionable"
+  }
+}
