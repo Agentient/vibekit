@@ -1,0 +1,494 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-factual_conflict",
+  "input_sha256": "619f770cb58f19be3fadc6b397848648cb026cbbeaa4504dff25263b81c1d72d",
+  "stage": "done",
+  "source_index": 2,
+  "cluster_index": 1,
+  "revision_round": 0,
+  "contract": {
+    "objective": "Find the supplied retry limit.",
+    "decision_statement": null,
+    "audience": "A technical reviewer",
+    "requirements": [
+      {
+        "id": "R1",
+        "statement": "State the supplied maximum retry count without averaging.",
+        "origin": "explicit",
+        "basis": "Stated in the original request.",
+        "necessity": "must",
+        "importance": "high",
+        "acceptance_test": "The answer explicitly addresses: State the supplied maximum retry count without averaging."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "Q1",
+        "name": "request_fidelity",
+        "weight": 0.6,
+        "critical": true,
+        "anchors": {
+          "0": "Does not answer the request.",
+          "1": "Addresses a small part.",
+          "2": "Partial answer with a material omission.",
+          "3": "Meets the main request with a minor omission.",
+          "4": "Meets every explicit request element."
+        }
+      },
+      {
+        "id": "Q2",
+        "name": "decision_usefulness",
+        "weight": 0.4,
+        "critical": false,
+        "anchors": {
+          "0": "No usable decision guidance.",
+          "1": "Vague direction only.",
+          "2": "Some concrete guidance, with substantial gaps.",
+          "3": "Actionable guidance with stated limits.",
+          "4": "Actionable, coherent guidance and clear stopping/verification conditions."
+        }
+      }
+    ],
+    "assumptions": [],
+    "objectives": [],
+    "excluded_scope": [],
+    "output_format": "Markdown answer with evidence and limitations.",
+    "inferred_request": false
+  },
+  "extractions": [
+    {
+      "source_id": "SRC1",
+      "units": [
+        {
+          "id": "U1",
+          "origin": "response",
+          "kind": "claim",
+          "statement": "The supplied Nimbus v1 specification allows 3 retries.",
+          "epistemic_type": "supplied_fact",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": "v1",
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC1",
+              "start": 0,
+              "end": 54,
+              "quote": "The supplied Nimbus v1 specification allows 3 retries."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    },
+    {
+      "source_id": "SRC2",
+      "units": [
+        {
+          "id": "U2",
+          "origin": "response",
+          "kind": "claim",
+          "statement": "The supplied Nimbus v1 specification allows 5 retries.",
+          "epistemic_type": "supplied_fact",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": "v1",
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC2",
+              "start": 0,
+              "end": 54,
+              "quote": "The supplied Nimbus v1 specification allows 5 retries."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    }
+  ],
+  "alignment": {
+    "clusters": [
+      {
+        "id": "CL1",
+        "topic": "R1",
+        "unit_ids": [
+          "U1",
+          "U2"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "REL1",
+        "cluster_id": "CL1",
+        "left_id": "U1",
+        "right_id": "U2",
+        "kind": "contradicts",
+        "conflict_type": "factual",
+        "certainty": "clear",
+        "rationale": "The relation follows the explicit supplied scope and propositions."
+      }
+    ],
+    "alignment_limitations": []
+  },
+  "resolutions": [
+    {
+      "cluster_id": "CL1",
+      "action": "accept",
+      "disposition": {
+        "accepted_ids": [
+          "U1"
+        ],
+        "rejected_ids": [
+          "U2"
+        ],
+        "conditional": [],
+        "unresolved_ids": []
+      },
+      "new_units": [],
+      "evidence": [
+        {
+          "id": "E1",
+          "kind": "user_context",
+          "title": "Synthetic scenario specification (not a real vendor claim)",
+          "uri": null,
+          "source_id": "CTX1",
+          "locator": "Provided context excerpt",
+          "excerpt": "FICTIONAL TEST SPECIFICATION: Nimbus v1 allows a maximum of 3 retries.",
+          "access": "provided",
+          "retrieved_at": null,
+          "published_at": null,
+          "as_of": null,
+          "independence_group": "CTX1",
+          "quality": {
+            "directness": "direct",
+            "authority": "appropriate",
+            "freshness": "not_time_sensitive"
+          },
+          "calculation": null
+        }
+      ],
+      "evidence_links": [
+        {
+          "id": "L1",
+          "evidence_id": "E1",
+          "unit_id": "U1",
+          "stance": "supports",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        },
+        {
+          "id": "L2",
+          "evidence_id": "E1",
+          "unit_id": "U2",
+          "stance": "refutes",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        }
+      ],
+      "rationale": "Authored fixture decision: retain only the compatible and supported contribution; rejected alternatives are not restored.",
+      "residual_uncertainties": [],
+      "diagnostic_question": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "strong",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "discovery": {
+    "gaps": [],
+    "new_units": [],
+    "evidence": [],
+    "evidence_links": [],
+    "insights": [],
+    "disposition": {
+      "accepted_ids": [],
+      "rejected_ids": [],
+      "conditional": [],
+      "unresolved_ids": []
+    },
+    "independent_scan_summary": "Checked the original requirements, assumptions, risks, and action boundary independently of source agreement."
+  },
+  "plan": {
+    "thesis": "Use the supported, compatible contributions and preserve material limits.",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "purpose": "Answer the original request.",
+        "unit_ids": [
+          "U1"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "included_unit_ids": [
+      "U1"
+    ],
+    "excluded_units": [],
+    "uncertainties_to_disclose": [],
+    "recommendation_status": "actionable"
+  },
+  "candidate": {
+    "title": "Synthesized answer",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "text": "The supplied fictional Nimbus v1 specification allows a maximum of 3 retries. [E1]",
+        "assertions": [
+          {
+            "id": "A1",
+            "text": "The supplied fictional Nimbus v1 specification allows a maximum of 3 retries. [E1]",
+            "unit_ids": [
+              "U1"
+            ],
+            "evidence_ids": [
+              "E1"
+            ],
+            "kind": "fact",
+            "conditional": false
+          }
+        ]
+      }
+    ],
+    "limitations": []
+  },
+  "review": {
+    "reviewer_context": "same_context",
+    "identity_blinded": false,
+    "order_swapped": true,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "pass",
+        "section_ids": [
+          "S1"
+        ],
+        "rationale": "The candidate explicitly addresses this requirement in the authored fixture."
+      }
+    ],
+    "scores": [
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q1",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q2",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q1",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q2",
+        "score": 2,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q1",
+        "score": 4,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q2",
+        "score": 4,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      }
+    ],
+    "checks": [
+      {
+        "name": "coverage_regression",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "contradictions",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "evidence_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "uncertainty_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "traceability",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "coherence",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "unsupported_new_claims",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "dependency_compatibility",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      }
+    ],
+    "material_improvements": [
+      "The result combines useful coverage or corrects the specific defect."
+    ],
+    "regressions": [],
+    "comparison": "improved",
+    "revision_instructions": [],
+    "limitations": []
+  },
+  "history": [],
+  "status": "completed_qualified",
+  "failure_attempts": {},
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-09-15T00:59:11.252990+00:00",
+      "task_id": "specify-0-0-r0",
+      "stage": "specify",
+      "result_sha256": "6741d7e9c13a0fe57f7409d7de0a4badd6acbde76ea08ada9a2765f3041fa5cf",
+      "state_sha256": "1d16a8c29bef3e2894155fdc3af328aefeb41e46f339e9c10bc16922eccb677d"
+    },
+    {
+      "seq": 2,
+      "at": "2026-09-15T00:59:11.257828+00:00",
+      "task_id": "extract-0-0-r0",
+      "stage": "extract",
+      "result_sha256": "7c8e16391532c03d4026552f5e5e98aba25224018e391fe530a915837b08aa62",
+      "state_sha256": "f340ff70b458c33645ca78332f3bafd8f326e247b78dc2b4f71c10ddb5c61cef"
+    },
+    {
+      "seq": 3,
+      "at": "2026-09-15T00:59:11.263757+00:00",
+      "task_id": "extract-1-0-r0",
+      "stage": "extract",
+      "result_sha256": "adbf4210e9c83ef71b58bf7df9bc9ab13623e4d327faf3b7d18a388a3dee0305",
+      "state_sha256": "2e3995edf931d7ffa8d2b5bef24964969d0fbca2f64ea3e855b80fc028253de5"
+    },
+    {
+      "seq": 4,
+      "at": "2026-09-15T00:59:11.270635+00:00",
+      "task_id": "align-2-0-r0",
+      "stage": "align",
+      "result_sha256": "101bff31a53a48ec843448c1134b984dc6bfb771b3ab79b6824da0a2ca6f5b3e",
+      "state_sha256": "eb932da73deccc7ed125bf0bf3faf5146cbfb710d0b57f9a9bfa75340fb4c0f7"
+    },
+    {
+      "seq": 5,
+      "at": "2026-09-15T00:59:11.278501+00:00",
+      "task_id": "resolve-2-0-r0",
+      "stage": "resolve",
+      "result_sha256": "1755399a0c82942626c17aedddbdf81def3b555937e0defbf6d2c97a98522e00",
+      "state_sha256": "95320f1f5efbca2f953e318cfb499e4dbd257c36cd8c52b201677b0bba28e23f"
+    },
+    {
+      "seq": 6,
+      "at": "2026-09-15T00:59:11.287409+00:00",
+      "task_id": "discover-2-1-r0",
+      "stage": "discover",
+      "result_sha256": "f59ab1a33f0f8b3e6ca406caa537882ef5829297c8bc1a353dbc33b9b743ef1f",
+      "state_sha256": "8074cb3bc2114819d342d159bc15e0c62c2d605bd24ffca87becb0238afe9a57"
+    },
+    {
+      "seq": 7,
+      "at": "2026-09-15T00:59:11.296548+00:00",
+      "task_id": "plan-2-1-r0",
+      "stage": "plan",
+      "result_sha256": "82d51b017bdad74e4452ee51a33049a96f3f16dad834872143a1e57d875e5c4b",
+      "state_sha256": "21b6d5530658e68b95b0091410153ff05913f68d147a798dd895fe36b3ffda9f"
+    },
+    {
+      "seq": 8,
+      "at": "2026-09-15T00:59:11.307132+00:00",
+      "task_id": "compose-2-1-r0",
+      "stage": "compose",
+      "result_sha256": "8bbd8acc14a7b9cf2bca437b00896b87759d123ccb6fd82cdc31a0675384e1a6",
+      "state_sha256": "cd5fe9e3d9db996423b445c78ae0e96e17d6a3b7211741d7bb218f604361901c"
+    },
+    {
+      "seq": 9,
+      "at": "2026-09-15T00:59:11.320700+00:00",
+      "task_id": "critique-2-1-r0",
+      "stage": "critique",
+      "result_sha256": "fa5f87d67cf2714adadcf74d16fc43a0fce3520c79f93e24a4c2650be51c40f1",
+      "state_sha256": "6990b6ade6a2619b209e044e7057afffa37cab99ec6293bad22c1588c2832ac9"
+    }
+  ]
+}

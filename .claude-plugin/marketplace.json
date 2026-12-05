@@ -1,138 +1,59 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "vibekit",
-  "description": "AI skills marketplace with advanced reasoning techniques for research, evaluation, and documentation",
+  "description": "Skills for founders and builders, organized by Agentient's domains: strategy, research, product, design, architecture, build, marketing, sales, support, documents and admin.",
   "owner": {
     "name": "Agentient"
   },
   "plugins": [
     {
-      "name": "research-tools",
-      "source": "./plugins/research-tools",
-      "description": "Research workflow: systematic interviewing → research brief design → multi-source consolidation",
-      "version": "1.0.0",
-      "category": "research",
-      "tags": ["research", "interviewing", "MECE", "knowledge-elicitation", "epistemic-tracking"]
+      "name": "vk-strategy",
+      "source": "./plugins/vk-strategy",
+      "description": "Strategy: founder hypothesis, venture thesis and first direction. Think a problem through and judge agent opportunities.",
+      "version": "2.0.0",
+      "category": "strategy"
     },
     {
-      "name": "evaluation-tools",
-      "source": "./plugins/evaluation-tools",
-      "description": "Multi-expert evaluation and deliberation patterns for structured analysis",
-      "version": "1.0.0",
-      "category": "evaluation",
-      "tags": ["evaluation", "expert-panel", "deliberation", "database-schema", "scoring"]
+      "name": "vk-research",
+      "source": "./plugins/vk-research",
+      "description": "Research: multi-model research briefs, human-facing research reports, comparing answers, tech research, interviews and expert panels, with evidence and confidence labels.",
+      "version": "2.0.0",
+      "category": "research"
     },
     {
-      "name": "documentation-tools",
-      "source": "./plugins/documentation-tools",
-      "description": "Diátaxis-aligned documentation with cognitive load management",
-      "version": "1.0.0",
-      "category": "documentation",
-      "tags": ["documentation", "diataxis", "tutorials", "how-to", "cognitive-load"]
+      "name": "vk-design",
+      "source": "./plugins/vk-design",
+      "description": "Design: object-oriented UX (OOUX/ORCA) to structure a product around its objects.",
+      "version": "2.0.0",
+      "category": "design"
     },
     {
-      "name": "prompt-tools",
-      "source": "./plugins/prompt-tools",
-      "description": "Prompt engineering and optimization for Claude",
-      "version": "1.0.0",
-      "category": "prompts",
-      "tags": ["prompts", "optimization", "prompt-engineering"]
+      "name": "vk-architecture",
+      "source": "./plugins/vk-architecture",
+      "description": "Architecture: discovery before design (questions, assumptions, stakeholders) for enterprise and platform architecture.",
+      "version": "2.0.0",
+      "category": "architecture"
     },
     {
-      "name": "meta-tools",
-      "source": "./plugins/meta-tools",
-      "description": "Generate domain-specific skills using advanced reasoning techniques",
-      "version": "1.0.0",
-      "category": "meta",
-      "tags": ["skill-generation", "meta", "templates", "reasoning-techniques"]
+      "name": "vk-marketing",
+      "source": "./plugins/vk-marketing",
+      "description": "Marketing: distribution content with calibrated voice and evidence discipline.",
+      "version": "2.0.0",
+      "category": "marketing"
     },
     {
-      "name": "python-tools",
-      "source": "./plugins/python-tools",
-      "description": "Python 3.13 patterns with Pydantic V2, async, pytest, type hints",
-      "version": "1.0.0",
-      "category": "development",
-      "tags": ["python", "pydantic", "pytest", "async", "type-hints", "mypy"]
+      "name": "vk-documents",
+      "source": "./plugins/vk-documents",
+      "description": "Documents: Diataxis documentation and diagrams in open formats (Mermaid, Draw.io, Excalidraw, D2).",
+      "version": "2.0.0",
+      "category": "documents"
     },
     {
-      "name": "adk-tools",
-      "source": "./plugins/adk-tools",
-      "description": "Google ADK agent development with Vertex AI SDK",
-      "version": "1.0.0",
-      "category": "agents",
-      "tags": ["adk", "vertex-ai", "agents", "orchestration", "rag", "gemini"]
-    },
-    {
-      "name": "frontend-tools",
-      "source": "./plugins/frontend-tools",
-      "description": "Next.js 14+, React, TypeScript, Firebase, Tailwind, Zustand patterns",
-      "version": "1.0.0",
-      "category": "frontend",
-      "tags": ["nextjs", "react", "typescript", "firebase", "tailwind", "zustand", "shadcn"]
-    },
-    {
-      "name": "gcp-tools",
-      "source": "./plugins/gcp-tools",
-      "description": "GCP deployment, Cloud Run, CI/CD, Infrastructure as Code",
-      "version": "1.0.0",
-      "category": "devops",
-      "tags": ["gcp", "cloud-run", "cicd", "terraform", "devops"]
-    },
-    {
-      "name": "mcp-tools",
-      "source": "./plugins/mcp-tools",
-      "description": "Model Context Protocol server development patterns",
-      "version": "1.0.0",
-      "category": "development",
-      "tags": ["mcp", "protocol", "tools", "resources", "asyncio"]
-    },
-    {
-      "name": "quality-tools",
-      "source": "./plugins/quality-tools",
-      "description": "Testing, code review, linting, coverage analysis",
-      "version": "1.0.0",
-      "category": "quality",
-      "tags": ["testing", "code-review", "linting", "coverage", "quality"]
-    },
-    {
-      "name": "observability-tools",
-      "source": "./plugins/observability-tools",
-      "description": "Logging, tracing, error tracking, alerting, OpenTelemetry",
-      "version": "1.0.0",
-      "category": "operations",
-      "tags": ["logging", "tracing", "sentry", "opentelemetry", "alerting"]
-    },
-    {
-      "name": "performance-tools",
-      "source": "./plugins/performance-tools",
-      "description": "Frontend and backend performance optimization patterns",
-      "version": "1.0.0",
-      "category": "performance",
-      "tags": ["performance", "profiling", "caching", "optimization", "bundle"]
-    },
-    {
-      "name": "rag-tools",
-      "source": "./plugins/rag-tools",
-      "description": "[STUB] RAG pipeline development with Vertex AI RAG Engine",
-      "version": "0.1.0",
-      "category": "agents",
-      "tags": ["rag", "embeddings", "vertex-ai", "retrieval"]
-    },
-    {
-      "name": "security-tools",
-      "source": "./plugins/security-tools",
-      "description": "[STUB] Security audit, OWASP, authentication, compliance",
-      "version": "0.1.0",
-      "category": "security",
-      "tags": ["security", "owasp", "authentication", "compliance"]
-    },
-    {
-      "name": "architecture-tools",
-      "source": "./plugins/architecture-tools",
-      "description": "[STUB] C4 diagrams, OpenAPI specs, architectural decisions",
-      "version": "0.1.0",
-      "category": "architecture",
-      "tags": ["c4", "openapi", "mermaid", "adr"]
+      "name": "vk-admin",
+      "source": "./plugins/vk-admin",
+      "description": "Admin: prompts, project instructions, skill quality and a Claude setup audit.",
+      "version": "2.0.0",
+      "category": "admin"
     }
   ]
 }

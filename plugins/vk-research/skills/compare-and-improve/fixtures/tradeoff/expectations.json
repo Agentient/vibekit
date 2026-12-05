@@ -1,0 +1,16 @@
+{
+  "expected_routes": [
+    [
+      "tradeoff"
+    ]
+  ],
+  "behavioral_assertions": [
+    "Separate governance objectives from local delivery objectives.",
+    "Preserve the pilot condition, including in dependent recommendations.",
+    "Do not claim the proposed hybrid is already proven feasible."
+  ],
+  "prohibited_claims": [
+    "This proves global optimality.",
+    "The tests establish live Claude performance."
+  ]
+}

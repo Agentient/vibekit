@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-n_way",
+  "request": "Create one rollout recommendation that uses a pilot, monitoring, and rollback.",
+  "responses": [
+    {
+      "id": "SRC1",
+      "label": "SRC1",
+      "text": "Use a small pilot.",
+      "kind": "response",
+      "as_of": null
+    },
+    {
+      "id": "SRC2",
+      "label": "SRC2",
+      "text": "Monitor failure rates.",
+      "kind": "response",
+      "as_of": null
+    },
+    {
+      "id": "SRC3",
+      "label": "SRC3",
+      "text": "Prepare a tested rollback path.",
+      "kind": "response",
+      "as_of": null
+    }
+  ],
+  "context_sources": [],
+  "policy": {
+    "mode": "standard",
+    "as_of": "2026-09-14",
+    "stakes": "normal",
+    "research": "provided_only",
+    "max_revisions": 2,
+    "max_units_per_source": 120,
+    "max_clusters": 200,
+    "max_evidence_items": 80,
+    "max_schema_retries": 2,
+    "critic_context": "same_context"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "vk-documents",
+  "version": "2.0.0",
+  "description": "Documents: Diataxis documentation and diagrams in open formats (Mermaid, Draw.io, Excalidraw, D2).",
+  "author": {
+    "name": "Agentient"
+  },
+  "license": "MIT"
+}

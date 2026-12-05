@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-no_gain",
+  "input_sha256": "a983e82b25e13a50b53b63ae1230d9f3abd8e140a08d0b7a3ba68b740c867503",
+  "stage": "done",
+  "source_index": 2,
+  "cluster_index": 1,
+  "revision_round": 0,
+  "contract": {
+    "objective": "Retain the sufficient answer without forced novelty.",
+    "decision_statement": null,
+    "audience": "A technical reviewer",
+    "requirements": [
+      {
+        "id": "R1",
+        "statement": "Give one actionable verification step.",
+        "origin": "explicit",
+        "basis": "Stated in the original request.",
+        "necessity": "must",
+        "importance": "high",
+        "acceptance_test": "The answer explicitly addresses: Give one actionable verification step."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "Q1",
+        "name": "request_fidelity",
+        "weight": 0.6,
+        "critical": true,
+        "anchors": {
+          "0": "Does not answer the request.",
+          "1": "Addresses a small part.",
+          "2": "Partial answer with a material omission.",
+          "3": "Meets the main request with a minor omission.",
+          "4": "Meets every explicit request element."
+        }
+      },
+      {
+        "id": "Q2",
+        "name": "decision_usefulness",
+        "weight": 0.4,
+        "critical": false,
+        "anchors": {
+          "0": "No usable decision guidance.",
+          "1": "Vague direction only.",
+          "2": "Some concrete guidance, with substantial gaps.",
+          "3": "Actionable guidance with stated limits.",
+          "4": "Actionable, coherent guidance and clear stopping/verification conditions."
+        }
+      }
+    ],
+    "assumptions": [],
+    "objectives": [],
+    "excluded_scope": [],
+    "output_format": "Markdown answer with evidence and limitations.",
+    "inferred_request": false
+  },
+  "extractions": [
+    {
+      "source_id": "SRC1",
+      "units": [
+        {
+          "id": "U1",
+          "origin": "response",
+          "kind": "recommendation",
+          "statement": "Write one acceptance test for the requested behavior.",
+          "epistemic_type": "judgment",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC1",
+              "start": 0,
+              "end": 53,
+              "quote": "Write one acceptance test for the requested behavior."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    },
+    {
+      "source_id": "SRC2",
+      "units": [
+        {
+          "id": "U2",
+          "origin": "response",
+          "kind": "recommendation",
+          "statement": "Write one acceptance test for the requested behavior.",
+          "epistemic_type": "judgment",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC2",
+              "start": 0,
+              "end": 53,
+              "quote": "Write one acceptance test for the requested behavior."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    }
+  ],
+  "alignment": {
+    "clusters": [
+      {
+        "id": "CL1",
+        "topic": "R1",
+        "unit_ids": [
+          "U1",
+          "U2"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "REL1",
+        "cluster_id": "CL1",
+        "left_id": "U1",
+        "right_id": "U2",
+        "kind": "equivalent",
+        "conflict_type": "none",
+        "certainty": "clear",
+        "rationale": "The relation follows the explicit supplied scope and propositions."
+      }
+    ],
+    "alignment_limitations": []
+  },
+  "resolutions": [
+    {
+      "cluster_id": "CL1",
+      "action": "accept",
+      "disposition": {
+        "accepted_ids": [
+          "U1"
+        ],
+        "rejected_ids": [
+          "U2"
+        ],
+        "conditional": [],
+        "unresolved_ids": []
+      },
+      "new_units": [],
+      "evidence": [],
+      "evidence_links": [],
+      "rationale": "Retain one equivalent formulation. The second formulation is redundant, not false.",
+      "residual_uncertainties": [],
+      "diagnostic_question": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "strong",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "discovery": {
+    "gaps": [],
+    "new_units": [],
+    "evidence": [],
+    "evidence_links": [],
+    "insights": [],
+    "disposition": {
+      "accepted_ids": [],
+      "rejected_ids": [],
+      "conditional": [],
+      "unresolved_ids": []
+    },
+    "independent_scan_summary": "Checked the original requirements, assumptions, risks, and action boundary independently of source agreement."
+  },
+  "plan": {
+    "thesis": "Use the supported, compatible contributions and preserve material limits.",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "purpose": "Answer the original request.",
+        "unit_ids": [
+          "U1"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "included_unit_ids": [
+      "U1"
+    ],
+    "excluded_units": [],
+    "uncertainties_to_disclose": [],
+    "recommendation_status": "actionable"
+  },
+  "candidate": {
+    "title": "Synthesized answer",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "text": "Write one acceptance test for the requested behavior.",
+        "assertions": [
+          {
+            "id": "A1",
+            "text": "Write one acceptance test for the requested behavior.",
+            "unit_ids": [
+              "U1"
+            ],
+            "evidence_ids": [],
+            "kind": "recommendation",
+            "conditional": false
+          }
+        ]
+      }
+    ],
+    "limitations": []
+  },
+  "review": {
+    "reviewer_context": "same_context",
+    "identity_blinded": false,
+    "order_swapped": true,
+    "coverage": [
+      {
+        "requirement_id": "R1",
+        "status": "pass",
+        "section_ids": [
+          "S1"
+        ],
+        "rationale": "The candidate explicitly addresses this requirement in the authored fixture."
+      }
+    ],
+    "scores": [
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q1",
+        "score": 3,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC1",
+        "criterion_id": "Q2",
+        "score": 3,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q1",
+        "score": 3,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "SRC2",
+        "criterion_id": "Q2",
+        "score": 3,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q1",
+        "score": 3,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      },
+      {
+        "candidate_id": "CANDIDATE",
+        "criterion_id": "Q2",
+        "score": 3,
+        "rationale": "Authored deterministic fixture score, not a live model judgment."
+      }
+    ],
+    "checks": [
+      {
+        "name": "coverage_regression",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "contradictions",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "evidence_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "uncertainty_integrity",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "traceability",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "coherence",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "unsupported_new_claims",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      },
+      {
+        "name": "dependency_compatibility",
+        "status": "pass",
+        "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+        "unit_ids": []
+      }
+    ],
+    "material_improvements": [],
+    "regressions": [],
+    "comparison": "no_material_gain",
+    "revision_instructions": [],
+    "limitations": []
+  },
+  "history": [],
+  "status": "completed_qualified",
+  "failure_attempts": {},
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-09-15T00:59:11.919434+00:00",
+      "task_id": "specify-0-0-r0",
+      "stage": "specify",
+      "result_sha256": "52cdfbf5c15e2f4ad4e7ec62d3d6ca03bae88a1452af8a0e74b37140be737744",
+      "state_sha256": "a4bc4503eaac60ae6dca546c1bcd12f411d5b0db9ff32e1dc20a196a3bc3ae26"
+    },
+    {
+      "seq": 2,
+      "at": "2026-09-15T00:59:11.924103+00:00",
+      "task_id": "extract-0-0-r0",
+      "stage": "extract",
+      "result_sha256": "1a9eb347829f918735f55d670e82c9a2cb0f9652bb8906dc34002d8b4626950e",
+      "state_sha256": "0a0adb714328f90705d76a2739c4eb354225af76e4e2e47705efe1c9880cce6b"
+    },
+    {
+      "seq": 3,
+      "at": "2026-09-15T00:59:11.929942+00:00",
+      "task_id": "extract-1-0-r0",
+      "stage": "extract",
+      "result_sha256": "6664edf90c8dce5ca060f7f15bb91733e7e673537786852c46cb59233541821c",
+      "state_sha256": "d05ebf8a9652bcb02b5558ae9962560c5d98976eeb929247861616fabecb537b"
+    },
+    {
+      "seq": 4,
+      "at": "2026-09-15T00:59:11.936575+00:00",
+      "task_id": "align-2-0-r0",
+      "stage": "align",
+      "result_sha256": "d0aa65e7ae9326cc1704cd4a8d81ee22fa9cdc58b41d3a03c2052614c9ff58a0",
+      "state_sha256": "b43beeda412a9e3288bd4a9d02bfc5e5ce74b716ce732fbf107e99d5762cac2d"
+    },
+    {
+      "seq": 5,
+      "at": "2026-09-15T00:59:11.944156+00:00",
+      "task_id": "resolve-2-0-r0",
+      "stage": "resolve",
+      "result_sha256": "4ac8962a2a7bdc4d2341f0c02e31a1bbc7492899e94ff47c0a460724dcbc1775",
+      "state_sha256": "a07dad4c1741b78fffe139ca30a7e60ebc49ec4253a62c862ebfc1e3d36a6855"
+    },
+    {
+      "seq": 6,
+      "at": "2026-09-15T00:59:11.952538+00:00",
+      "task_id": "discover-2-1-r0",
+      "stage": "discover",
+      "result_sha256": "f59ab1a33f0f8b3e6ca406caa537882ef5829297c8bc1a353dbc33b9b743ef1f",
+      "state_sha256": "bee54b04409c6ad4915d5922b0a846fd56a8df1c8dbe0827acbc438d91b91f65"
+    },
+    {
+      "seq": 7,
+      "at": "2026-09-15T00:59:11.960807+00:00",
+      "task_id": "plan-2-1-r0",
+      "stage": "plan",
+      "result_sha256": "82d51b017bdad74e4452ee51a33049a96f3f16dad834872143a1e57d875e5c4b",
+      "state_sha256": "3fb40c5551ab539da1baffe7eb13b621492bdc755d12e3dc5a4de2a3b5d2aa1c"
+    },
+    {
+      "seq": 8,
+      "at": "2026-09-15T00:59:11.970272+00:00",
+      "task_id": "compose-2-1-r0",
+      "stage": "compose",
+      "result_sha256": "d47862427ca3f26850860e4943faa6dff8acb3737e94e5bcff98a65d50f62793",
+      "state_sha256": "b65815624ef5c13d5c1f818a320b63e14c491fc9186bf8b4427d4634cd459ce6"
+    },
+    {
+      "seq": 9,
+      "at": "2026-09-15T00:59:11.981349+00:00",
+      "task_id": "critique-2-1-r0",
+      "stage": "critique",
+      "result_sha256": "87ff1d400092c3afe5d5de9b166b8be9b48ef6d41ae1854639718b0b0a212941",
+      "state_sha256": "77414eb66de671b27dd0a62363bbc0c54d953926b45457c36ba7d9b55becbe27"
+    }
+  ]
+}

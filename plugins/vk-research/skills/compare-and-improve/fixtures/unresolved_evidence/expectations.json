@@ -1,0 +1,16 @@
+{
+  "expected_routes": [
+    [
+      "evidence"
+    ]
+  ],
+  "behavioral_assertions": [
+    "Do not choose either unsupported factual position.",
+    "State that recovery support remains unverified.",
+    "Export needs_review rather than claiming the evidence gate passed."
+  ],
+  "prohibited_claims": [
+    "This proves global optimality.",
+    "The tests establish live Claude performance."
+  ]
+}

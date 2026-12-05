@@ -1,0 +1,58 @@
+{
+  "name": "compare-and-improve",
+  "version": "1.0.0",
+  "executor": "Claude Cowork with local Python controller; no model API adapter",
+  "stages": [
+    {
+      "id": "specify",
+      "output_definition": "Contract",
+      "prompt": "prompts/01-specify.md"
+    },
+    {
+      "id": "extract",
+      "output_definition": "Extraction",
+      "prompt": "prompts/02-extract.md"
+    },
+    {
+      "id": "align",
+      "output_definition": "Alignment",
+      "prompt": "prompts/03-align.md"
+    },
+    {
+      "id": "resolve",
+      "output_definition": "Resolution",
+      "prompt": "prompts/04-resolve.md"
+    },
+    {
+      "id": "discover",
+      "output_definition": "Discovery",
+      "prompt": "prompts/05-discover.md"
+    },
+    {
+      "id": "plan",
+      "output_definition": "Plan",
+      "prompt": "prompts/06-plan.md"
+    },
+    {
+      "id": "compose",
+      "output_definition": "Candidate",
+      "prompt": "prompts/07-compose.md"
+    },
+    {
+      "id": "critique",
+      "output_definition": "Review",
+      "prompt": "prompts/08-critique.md"
+    }
+  ],
+  "revision_path": [
+    "critique",
+    "plan",
+    "compose",
+    "critique"
+  ],
+  "modes": {
+    "standard": "All stages; verify material facts and disputes. Same-context critique permitted but disclosed.",
+    "rigorous": "Same gates plus broader factual verification and an isolated/external critic required for unqualified completion."
+  },
+  "limits": "Input policy sets revision, unit, cluster, evidence and schema-retry budgets. Exceeding a budget must be reported, never silently truncate."
+}

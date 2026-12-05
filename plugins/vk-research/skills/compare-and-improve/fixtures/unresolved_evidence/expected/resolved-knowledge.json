@@ -1,0 +1,336 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-unresolved_evidence",
+  "original_request": "For this fictional vendor comparison, say whether we should rely on recovery support. No verification sources are available; explain the action boundary.",
+  "sources": [
+    {
+      "id": "SRC1",
+      "label": "SRC1",
+      "text": "Nimbus Z supports automatic recovery after regional failure.",
+      "kind": "response",
+      "as_of": null
+    },
+    {
+      "id": "SRC2",
+      "label": "SRC2",
+      "text": "Nimbus Z does not support automatic recovery after regional failure.",
+      "kind": "response",
+      "as_of": null
+    }
+  ],
+  "policy": {
+    "mode": "standard",
+    "as_of": "2026-09-14",
+    "stakes": "normal",
+    "research": "provided_only",
+    "max_revisions": 2,
+    "max_units_per_source": 120,
+    "max_clusters": 200,
+    "max_evidence_items": 80,
+    "max_schema_retries": 2,
+    "critic_context": "same_context"
+  },
+  "contract": {
+    "objective": "State the evidence limit and safe action boundary.",
+    "decision_statement": null,
+    "audience": "A technical reviewer",
+    "requirements": [
+      {
+        "id": "R1",
+        "statement": "Do not assert a recovery capability without supporting evidence.",
+        "origin": "explicit",
+        "basis": "Stated in the original request.",
+        "necessity": "must",
+        "importance": "high",
+        "acceptance_test": "The answer explicitly addresses: Do not assert a recovery capability without supporting evidence."
+      },
+      {
+        "id": "R2",
+        "statement": "State the verification step before relying on recovery.",
+        "origin": "explicit",
+        "basis": "Stated in the original request.",
+        "necessity": "must",
+        "importance": "high",
+        "acceptance_test": "The answer explicitly addresses: State the verification step before relying on recovery."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "Q1",
+        "name": "request_fidelity",
+        "weight": 0.6,
+        "critical": true,
+        "anchors": {
+          "0": "Does not answer the request.",
+          "1": "Addresses a small part.",
+          "2": "Partial answer with a material omission.",
+          "3": "Meets the main request with a minor omission.",
+          "4": "Meets every explicit request element."
+        }
+      },
+      {
+        "id": "Q2",
+        "name": "decision_usefulness",
+        "weight": 0.4,
+        "critical": false,
+        "anchors": {
+          "0": "No usable decision guidance.",
+          "1": "Vague direction only.",
+          "2": "Some concrete guidance, with substantial gaps.",
+          "3": "Actionable guidance with stated limits.",
+          "4": "Actionable, coherent guidance and clear stopping/verification conditions."
+        }
+      }
+    ],
+    "assumptions": [],
+    "objectives": [],
+    "excluded_scope": [],
+    "output_format": "Markdown answer with evidence and limitations.",
+    "inferred_request": false
+  },
+  "units": [
+    {
+      "id": "U1",
+      "origin": "response",
+      "kind": "claim",
+      "statement": "Nimbus Z supports automatic recovery after regional failure.",
+      "epistemic_type": "external_fact",
+      "scope": {
+        "population": "The supplied example only",
+        "conditions": [],
+        "timeframe": null,
+        "version": null,
+        "jurisdiction": null
+      },
+      "requirement_ids": [
+        "R1"
+      ],
+      "importance": "high",
+      "assumption_ids": [],
+      "objective_ids": [],
+      "dependency_ids": [],
+      "provenance": [
+        {
+          "source_id": "SRC1",
+          "start": 0,
+          "end": 60,
+          "quote": "Nimbus Z supports automatic recovery after regional failure."
+        }
+      ],
+      "derivation_summary": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "moderate",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    },
+    {
+      "id": "U2",
+      "origin": "response",
+      "kind": "claim",
+      "statement": "Nimbus Z does not support automatic recovery after regional failure.",
+      "epistemic_type": "external_fact",
+      "scope": {
+        "population": "The supplied example only",
+        "conditions": [],
+        "timeframe": null,
+        "version": null,
+        "jurisdiction": null
+      },
+      "requirement_ids": [
+        "R1"
+      ],
+      "importance": "high",
+      "assumption_ids": [],
+      "objective_ids": [],
+      "dependency_ids": [],
+      "provenance": [
+        {
+          "source_id": "SRC2",
+          "start": 0,
+          "end": 68,
+          "quote": "Nimbus Z does not support automatic recovery after regional failure."
+        }
+      ],
+      "derivation_summary": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "moderate",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    },
+    {
+      "id": "U3",
+      "origin": "generated",
+      "kind": "recommendation",
+      "statement": "Do not rely on recovery support until an applicable specification or controlled recovery test verifies it.",
+      "epistemic_type": "judgment",
+      "scope": {
+        "population": "The supplied example only",
+        "conditions": [],
+        "timeframe": null,
+        "version": null,
+        "jurisdiction": null
+      },
+      "requirement_ids": [
+        "R1",
+        "R2"
+      ],
+      "importance": "high",
+      "assumption_ids": [],
+      "objective_ids": [],
+      "dependency_ids": [],
+      "provenance": [],
+      "derivation_summary": "New contribution authored from the request and adjudicated context; fixture content only.",
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "moderate",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "alignment": {
+    "clusters": [
+      {
+        "id": "CL1",
+        "topic": "R1",
+        "unit_ids": [
+          "U1",
+          "U2"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "REL1",
+        "cluster_id": "CL1",
+        "left_id": "U1",
+        "right_id": "U2",
+        "kind": "contradicts",
+        "conflict_type": "factual",
+        "certainty": "clear",
+        "rationale": "The relation follows the explicit supplied scope and propositions."
+      }
+    ],
+    "alignment_limitations": []
+  },
+  "resolutions": [
+    {
+      "cluster_id": "CL1",
+      "action": "unresolved",
+      "disposition": {
+        "accepted_ids": [],
+        "rejected_ids": [],
+        "conditional": [],
+        "unresolved_ids": [
+          "U1",
+          "U2"
+        ]
+      },
+      "new_units": [],
+      "evidence": [],
+      "evidence_links": [],
+      "rationale": "Authored fixture decision: retain only the compatible and supported contribution; rejected alternatives are not restored.",
+      "residual_uncertainties": [
+        "Recovery support is unverified; the inputs conflict and no accessed evidence is available."
+      ],
+      "diagnostic_question": "What evidence would determine the disputed claim?",
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "absent",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "discovery": {
+    "gaps": [],
+    "new_units": [
+      {
+        "id": "U3",
+        "origin": "generated",
+        "kind": "recommendation",
+        "statement": "Do not rely on recovery support until an applicable specification or controlled recovery test verifies it.",
+        "epistemic_type": "judgment",
+        "scope": {
+          "population": "The supplied example only",
+          "conditions": [],
+          "timeframe": null,
+          "version": null,
+          "jurisdiction": null
+        },
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ],
+        "importance": "high",
+        "assumption_ids": [],
+        "objective_ids": [],
+        "dependency_ids": [],
+        "provenance": [],
+        "derivation_summary": "New contribution authored from the request and adjudicated context; fixture content only.",
+        "assessment": {
+          "classification_certainty": "clear",
+          "support_level": "moderate",
+          "applicability": "direct",
+          "assumption_status": "not_applicable",
+          "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+          "limitations": []
+        }
+      }
+    ],
+    "evidence": [],
+    "evidence_links": [],
+    "insights": [],
+    "disposition": {
+      "accepted_ids": [
+        "U3"
+      ],
+      "rejected_ids": [],
+      "conditional": [],
+      "unresolved_ids": []
+    },
+    "independent_scan_summary": "Checked the original requirements, assumptions, risks, and action boundary independently of source agreement."
+  },
+  "evidence": [],
+  "evidence_links": [],
+  "plan": {
+    "thesis": "Use the supported, compatible contributions and preserve material limits.",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "purpose": "Answer the original request.",
+        "unit_ids": [
+          "U3"
+        ],
+        "requirement_ids": [
+          "R1",
+          "R2"
+        ]
+      }
+    ],
+    "included_unit_ids": [
+      "U3"
+    ],
+    "excluded_units": [],
+    "uncertainties_to_disclose": [
+      "Recovery support is unverified; the inputs conflict and no accessed evidence is available."
+    ],
+    "recommendation_status": "no_recommendation"
+  }
+}

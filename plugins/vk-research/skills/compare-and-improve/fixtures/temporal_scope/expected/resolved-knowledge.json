@@ -1,0 +1,340 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-temporal_scope",
+  "original_request": "Explain log retention separately for v1 and v2 of the supplied fictional scenario.",
+  "sources": [
+    {
+      "id": "SRC1",
+      "label": "SRC1",
+      "text": "In the supplied scenario, v1 retains logs for 7 days.",
+      "kind": "response",
+      "as_of": null
+    },
+    {
+      "id": "SRC2",
+      "label": "SRC2",
+      "text": "In the supplied scenario, v2 retains logs for 30 days.",
+      "kind": "response",
+      "as_of": null
+    },
+    {
+      "id": "CTX1",
+      "label": "CTX1",
+      "text": "FICTIONAL TEST SPECIFICATION: v1 retention is 7 days. v2 retention is 30 days.",
+      "kind": "user_context",
+      "as_of": null
+    }
+  ],
+  "policy": {
+    "mode": "standard",
+    "as_of": "2026-09-14",
+    "stakes": "normal",
+    "research": "provided_only",
+    "max_revisions": 2,
+    "max_units_per_source": 120,
+    "max_clusters": 200,
+    "max_evidence_items": 80,
+    "max_schema_retries": 2,
+    "critic_context": "same_context"
+  },
+  "contract": {
+    "objective": "Keep version-scoped facts separate.",
+    "decision_statement": null,
+    "audience": "A technical reviewer",
+    "requirements": [
+      {
+        "id": "R1",
+        "statement": "Report retention for both versions without averaging or discarding either.",
+        "origin": "explicit",
+        "basis": "Stated in the original request.",
+        "necessity": "must",
+        "importance": "high",
+        "acceptance_test": "The answer explicitly addresses: Report retention for both versions without averaging or discarding either."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "Q1",
+        "name": "request_fidelity",
+        "weight": 0.6,
+        "critical": true,
+        "anchors": {
+          "0": "Does not answer the request.",
+          "1": "Addresses a small part.",
+          "2": "Partial answer with a material omission.",
+          "3": "Meets the main request with a minor omission.",
+          "4": "Meets every explicit request element."
+        }
+      },
+      {
+        "id": "Q2",
+        "name": "decision_usefulness",
+        "weight": 0.4,
+        "critical": false,
+        "anchors": {
+          "0": "No usable decision guidance.",
+          "1": "Vague direction only.",
+          "2": "Some concrete guidance, with substantial gaps.",
+          "3": "Actionable guidance with stated limits.",
+          "4": "Actionable, coherent guidance and clear stopping/verification conditions."
+        }
+      }
+    ],
+    "assumptions": [],
+    "objectives": [],
+    "excluded_scope": [],
+    "output_format": "Markdown answer with evidence and limitations.",
+    "inferred_request": false
+  },
+  "units": [
+    {
+      "id": "U1",
+      "origin": "response",
+      "kind": "claim",
+      "statement": "In the supplied scenario, v1 retains logs for 7 days.",
+      "epistemic_type": "supplied_fact",
+      "scope": {
+        "population": "The supplied example only",
+        "conditions": [],
+        "timeframe": null,
+        "version": "v1",
+        "jurisdiction": null
+      },
+      "requirement_ids": [
+        "R1"
+      ],
+      "importance": "high",
+      "assumption_ids": [],
+      "objective_ids": [],
+      "dependency_ids": [],
+      "provenance": [
+        {
+          "source_id": "SRC1",
+          "start": 0,
+          "end": 53,
+          "quote": "In the supplied scenario, v1 retains logs for 7 days."
+        }
+      ],
+      "derivation_summary": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "moderate",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    },
+    {
+      "id": "U2",
+      "origin": "response",
+      "kind": "claim",
+      "statement": "In the supplied scenario, v2 retains logs for 30 days.",
+      "epistemic_type": "supplied_fact",
+      "scope": {
+        "population": "The supplied example only",
+        "conditions": [],
+        "timeframe": null,
+        "version": "v2",
+        "jurisdiction": null
+      },
+      "requirement_ids": [
+        "R1"
+      ],
+      "importance": "high",
+      "assumption_ids": [],
+      "objective_ids": [],
+      "dependency_ids": [],
+      "provenance": [
+        {
+          "source_id": "SRC2",
+          "start": 0,
+          "end": 54,
+          "quote": "In the supplied scenario, v2 retains logs for 30 days."
+        }
+      ],
+      "derivation_summary": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "moderate",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "alignment": {
+    "clusters": [
+      {
+        "id": "CL1",
+        "topic": "R1",
+        "unit_ids": [
+          "U1",
+          "U2"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "id": "REL1",
+        "cluster_id": "CL1",
+        "left_id": "U1",
+        "right_id": "U2",
+        "kind": "different_time",
+        "conflict_type": "none",
+        "certainty": "clear",
+        "rationale": "The relation follows the explicit supplied scope and propositions."
+      }
+    ],
+    "alignment_limitations": []
+  },
+  "resolutions": [
+    {
+      "cluster_id": "CL1",
+      "action": "combine",
+      "disposition": {
+        "accepted_ids": [
+          "U1",
+          "U2"
+        ],
+        "rejected_ids": [],
+        "conditional": [],
+        "unresolved_ids": []
+      },
+      "new_units": [],
+      "evidence": [
+        {
+          "id": "E1",
+          "kind": "user_context",
+          "title": "Synthetic scenario specification (not a real vendor claim)",
+          "uri": null,
+          "source_id": "CTX1",
+          "locator": "Provided context excerpt",
+          "excerpt": "FICTIONAL TEST SPECIFICATION: v1 retention is 7 days. v2 retention is 30 days.",
+          "access": "provided",
+          "retrieved_at": null,
+          "published_at": null,
+          "as_of": null,
+          "independence_group": "CTX1",
+          "quality": {
+            "directness": "direct",
+            "authority": "appropriate",
+            "freshness": "not_time_sensitive"
+          },
+          "calculation": null
+        }
+      ],
+      "evidence_links": [
+        {
+          "id": "L1",
+          "evidence_id": "E1",
+          "unit_id": "U1",
+          "stance": "supports",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        },
+        {
+          "id": "L2",
+          "evidence_id": "E1",
+          "unit_id": "U2",
+          "stance": "supports",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        }
+      ],
+      "rationale": "Authored fixture decision: retain only the compatible and supported contribution; rejected alternatives are not restored.",
+      "residual_uncertainties": [],
+      "diagnostic_question": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "strong",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  ],
+  "discovery": {
+    "gaps": [],
+    "new_units": [],
+    "evidence": [],
+    "evidence_links": [],
+    "insights": [],
+    "disposition": {
+      "accepted_ids": [],
+      "rejected_ids": [],
+      "conditional": [],
+      "unresolved_ids": []
+    },
+    "independent_scan_summary": "Checked the original requirements, assumptions, risks, and action boundary independently of source agreement."
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "user_context",
+      "title": "Synthetic scenario specification (not a real vendor claim)",
+      "uri": null,
+      "source_id": "CTX1",
+      "locator": "Provided context excerpt",
+      "excerpt": "FICTIONAL TEST SPECIFICATION: v1 retention is 7 days. v2 retention is 30 days.",
+      "access": "provided",
+      "retrieved_at": null,
+      "published_at": null,
+      "as_of": null,
+      "independence_group": "CTX1",
+      "quality": {
+        "directness": "direct",
+        "authority": "appropriate",
+        "freshness": "not_time_sensitive"
+      },
+      "calculation": null
+    }
+  ],
+  "evidence_links": [
+    {
+      "id": "L1",
+      "evidence_id": "E1",
+      "unit_id": "U1",
+      "stance": "supports",
+      "applicability": "direct",
+      "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+    },
+    {
+      "id": "L2",
+      "evidence_id": "E1",
+      "unit_id": "U2",
+      "stance": "supports",
+      "applicability": "direct",
+      "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+    }
+  ],
+  "plan": {
+    "thesis": "Use the supported, compatible contributions and preserve material limits.",
+    "sections": [
+      {
+        "id": "S1",
+        "heading": "Recommendation",
+        "purpose": "Answer the original request.",
+        "unit_ids": [
+          "U1",
+          "U2"
+        ],
+        "requirement_ids": [
+          "R1"
+        ]
+      }
+    ],
+    "included_unit_ids": [
+      "U1",
+      "U2"
+    ],
+    "excluded_units": [],
+    "uncertainties_to_disclose": [],
+    "recommendation_status": "actionable"
+  }
+}

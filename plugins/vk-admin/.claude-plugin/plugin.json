@@ -1,0 +1,9 @@
+{
+  "name": "vk-admin",
+  "version": "2.0.0",
+  "description": "Admin: prompts, project instructions, skill quality and a Claude setup audit.",
+  "author": {
+    "name": "Agentient"
+  },
+  "license": "MIT"
+}

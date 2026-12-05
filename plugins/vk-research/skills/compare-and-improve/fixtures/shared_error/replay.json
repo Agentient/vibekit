@@ -1,0 +1,477 @@
+[
+  {
+    "stage": "specify",
+    "output": {
+      "objective": "Compute the total.",
+      "decision_statement": null,
+      "audience": "A technical reviewer",
+      "requirements": [
+        {
+          "id": "R1",
+          "statement": "Compute 7 multiplied by 8 correctly.",
+          "origin": "explicit",
+          "basis": "Stated in the original request.",
+          "necessity": "must",
+          "importance": "high",
+          "acceptance_test": "The answer explicitly addresses: Compute 7 multiplied by 8 correctly."
+        }
+      ],
+      "criteria": [
+        {
+          "id": "Q1",
+          "name": "request_fidelity",
+          "weight": 0.6,
+          "critical": true,
+          "anchors": {
+            "0": "Does not answer the request.",
+            "1": "Addresses a small part.",
+            "2": "Partial answer with a material omission.",
+            "3": "Meets the main request with a minor omission.",
+            "4": "Meets every explicit request element."
+          }
+        },
+        {
+          "id": "Q2",
+          "name": "decision_usefulness",
+          "weight": 0.4,
+          "critical": false,
+          "anchors": {
+            "0": "No usable decision guidance.",
+            "1": "Vague direction only.",
+            "2": "Some concrete guidance, with substantial gaps.",
+            "3": "Actionable guidance with stated limits.",
+            "4": "Actionable, coherent guidance and clear stopping/verification conditions."
+          }
+        }
+      ],
+      "assumptions": [],
+      "objectives": [],
+      "excluded_scope": [],
+      "output_format": "Markdown answer with evidence and limitations.",
+      "inferred_request": false
+    }
+  },
+  {
+    "stage": "extract",
+    "output": {
+      "source_id": "SRC1",
+      "units": [
+        {
+          "id": "U1",
+          "origin": "response",
+          "kind": "metric",
+          "statement": "Seven groups of eight items contain 54 items.",
+          "epistemic_type": "deduction",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC1",
+              "start": 0,
+              "end": 45,
+              "quote": "Seven groups of eight items contain 54 items."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    }
+  },
+  {
+    "stage": "extract",
+    "output": {
+      "source_id": "SRC2",
+      "units": [
+        {
+          "id": "U2",
+          "origin": "response",
+          "kind": "metric",
+          "statement": "The total for 7 groups of 8 is 54.",
+          "epistemic_type": "deduction",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [
+            {
+              "source_id": "SRC2",
+              "start": 0,
+              "end": 34,
+              "quote": "The total for 7 groups of 8 is 54."
+            }
+          ],
+          "derivation_summary": null,
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "omissions": [],
+      "coverage_notes": "All material content in this synthetic source has been represented."
+    }
+  },
+  {
+    "stage": "align",
+    "output": {
+      "clusters": [
+        {
+          "id": "CL1",
+          "topic": "R1",
+          "unit_ids": [
+            "U1",
+            "U2"
+          ],
+          "requirement_ids": [
+            "R1"
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "id": "REL1",
+          "cluster_id": "CL1",
+          "left_id": "U1",
+          "right_id": "U2",
+          "kind": "equivalent",
+          "conflict_type": "none",
+          "certainty": "clear",
+          "rationale": "The relation follows the explicit supplied scope and propositions."
+        }
+      ],
+      "alignment_limitations": []
+    }
+  },
+  {
+    "stage": "resolve",
+    "output": {
+      "cluster_id": "CL1",
+      "action": "replace",
+      "disposition": {
+        "accepted_ids": [
+          "U3"
+        ],
+        "rejected_ids": [
+          "U1",
+          "U2"
+        ],
+        "conditional": [],
+        "unresolved_ids": []
+      },
+      "new_units": [
+        {
+          "id": "U3",
+          "origin": "generated",
+          "kind": "metric",
+          "statement": "Seven multiplied by eight is 56.",
+          "epistemic_type": "deduction",
+          "scope": {
+            "population": "The supplied example only",
+            "conditions": [],
+            "timeframe": null,
+            "version": null,
+            "jurisdiction": null
+          },
+          "requirement_ids": [
+            "R1"
+          ],
+          "importance": "high",
+          "assumption_ids": [],
+          "objective_ids": [],
+          "dependency_ids": [],
+          "provenance": [],
+          "derivation_summary": "New contribution authored from the request and adjudicated context; fixture content only.",
+          "assessment": {
+            "classification_certainty": "clear",
+            "support_level": "moderate",
+            "applicability": "direct",
+            "assumption_status": "not_applicable",
+            "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+            "limitations": []
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "id": "E1",
+          "kind": "calculation",
+          "title": "Checked arithmetic",
+          "uri": null,
+          "source_id": null,
+          "locator": "Arithmetic expression: 7 * 8",
+          "excerpt": "7 * 8 = 56",
+          "access": "provided",
+          "retrieved_at": null,
+          "published_at": null,
+          "as_of": null,
+          "independence_group": "CALC1",
+          "quality": {
+            "directness": "direct",
+            "authority": "appropriate",
+            "freshness": "not_time_sensitive"
+          },
+          "calculation": {
+            "expression": "7 * 8",
+            "result": 56
+          }
+        }
+      ],
+      "evidence_links": [
+        {
+          "id": "L1",
+          "evidence_id": "E1",
+          "unit_id": "U3",
+          "stance": "supports",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        },
+        {
+          "id": "L2",
+          "evidence_id": "E1",
+          "unit_id": "U1",
+          "stance": "refutes",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        },
+        {
+          "id": "L3",
+          "evidence_id": "E1",
+          "unit_id": "U2",
+          "stance": "refutes",
+          "applicability": "direct",
+          "rationale": "The provided excerpt or checked arithmetic directly discriminates this fixture proposition."
+        }
+      ],
+      "rationale": "Authored fixture decision: retain only the compatible and supported contribution; rejected alternatives are not restored.",
+      "residual_uncertainties": [],
+      "diagnostic_question": null,
+      "assessment": {
+        "classification_certainty": "clear",
+        "support_level": "strong",
+        "applicability": "direct",
+        "assumption_status": "not_applicable",
+        "basis_summary": "Authored fixture assessment, not a calibrated probability.",
+        "limitations": []
+      }
+    }
+  },
+  {
+    "stage": "discover",
+    "output": {
+      "gaps": [],
+      "new_units": [],
+      "evidence": [],
+      "evidence_links": [],
+      "insights": [],
+      "disposition": {
+        "accepted_ids": [],
+        "rejected_ids": [],
+        "conditional": [],
+        "unresolved_ids": []
+      },
+      "independent_scan_summary": "Checked the original requirements, assumptions, risks, and action boundary independently of source agreement."
+    }
+  },
+  {
+    "stage": "plan",
+    "output": {
+      "thesis": "Use the supported, compatible contributions and preserve material limits.",
+      "sections": [
+        {
+          "id": "S1",
+          "heading": "Recommendation",
+          "purpose": "Answer the original request.",
+          "unit_ids": [
+            "U3"
+          ],
+          "requirement_ids": [
+            "R1"
+          ]
+        }
+      ],
+      "included_unit_ids": [
+        "U3"
+      ],
+      "excluded_units": [],
+      "uncertainties_to_disclose": [],
+      "recommendation_status": "actionable"
+    }
+  },
+  {
+    "stage": "compose",
+    "output": {
+      "title": "Synthesized answer",
+      "sections": [
+        {
+          "id": "S1",
+          "heading": "Recommendation",
+          "text": "Seven groups of eight contain 56 items: 7 × 8 = 56. [E1]",
+          "assertions": [
+            {
+              "id": "A1",
+              "text": "Seven groups of eight contain 56 items: 7 × 8 = 56. [E1]",
+              "unit_ids": [
+                "U3"
+              ],
+              "evidence_ids": [
+                "E1"
+              ],
+              "kind": "fact",
+              "conditional": false
+            }
+          ]
+        }
+      ],
+      "limitations": []
+    }
+  },
+  {
+    "stage": "critique",
+    "output": {
+      "reviewer_context": "same_context",
+      "identity_blinded": false,
+      "order_swapped": true,
+      "coverage": [
+        {
+          "requirement_id": "R1",
+          "status": "pass",
+          "section_ids": [
+            "S1"
+          ],
+          "rationale": "The candidate explicitly addresses this requirement in the authored fixture."
+        }
+      ],
+      "scores": [
+        {
+          "candidate_id": "SRC1",
+          "criterion_id": "Q1",
+          "score": 0,
+          "rationale": "Authored deterministic fixture score, not a live model judgment."
+        },
+        {
+          "candidate_id": "SRC1",
+          "criterion_id": "Q2",
+          "score": 0,
+          "rationale": "Authored deterministic fixture score, not a live model judgment."
+        },
+        {
+          "candidate_id": "SRC2",
+          "criterion_id": "Q1",
+          "score": 0,
+          "rationale": "Authored deterministic fixture score, not a live model judgment."
+        },
+        {
+          "candidate_id": "SRC2",
+          "criterion_id": "Q2",
+          "score": 0,
+          "rationale": "Authored deterministic fixture score, not a live model judgment."
+        },
+        {
+          "candidate_id": "CANDIDATE",
+          "criterion_id": "Q1",
+          "score": 4,
+          "rationale": "Authored deterministic fixture score, not a live model judgment."
+        },
+        {
+          "candidate_id": "CANDIDATE",
+          "criterion_id": "Q2",
+          "score": 4,
+          "rationale": "Authored deterministic fixture score, not a live model judgment."
+        }
+      ],
+      "checks": [
+        {
+          "name": "coverage_regression",
+          "status": "pass",
+          "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+          "unit_ids": []
+        },
+        {
+          "name": "contradictions",
+          "status": "pass",
+          "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+          "unit_ids": []
+        },
+        {
+          "name": "evidence_integrity",
+          "status": "pass",
+          "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+          "unit_ids": []
+        },
+        {
+          "name": "uncertainty_integrity",
+          "status": "pass",
+          "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+          "unit_ids": []
+        },
+        {
+          "name": "traceability",
+          "status": "pass",
+          "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+          "unit_ids": []
+        },
+        {
+          "name": "coherence",
+          "status": "pass",
+          "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+          "unit_ids": []
+        },
+        {
+          "name": "unsupported_new_claims",
+          "status": "pass",
+          "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+          "unit_ids": []
+        },
+        {
+          "name": "dependency_compatibility",
+          "status": "pass",
+          "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+          "unit_ids": []
+        }
+      ],
+      "material_improvements": [
+        "The result combines useful coverage or corrects the specific defect."
+      ],
+      "regressions": [],
+      "comparison": "improved",
+      "revision_instructions": [],
+      "limitations": []
+    }
+  }
+]

@@ -1,0 +1,3 @@
+# Specialist route: quantitative
+
+Normalize quantities, units, denominators, time horizons, and rounding. Recompute arithmetic with a safe tool rather than trusting either response. Record the bounded expression and result as calculation evidence when the controller supports the expression. Distinguish a computed quantity from an uncertain forecast. Do not average incompatible numerical claims. Combining probability estimates needs genuinely comparable, calibrated forecasts and a justified dependence model; otherwise retain the alternatives and uncertainty. The default skill has no probability-pooling engine.

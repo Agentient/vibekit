@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-tradeoff",
+  "request": "Recommend a design approach balancing consistent policy and local delivery autonomy, with feasibility checked in a pilot.",
+  "responses": [
+    {
+      "id": "SRC1",
+      "label": "SRC1",
+      "text": "Centralize every decision to maximize consistent policy.",
+      "kind": "response",
+      "as_of": null
+    },
+    {
+      "id": "SRC2",
+      "label": "SRC2",
+      "text": "Delegate every decision to local teams to maximize delivery autonomy.",
+      "kind": "response",
+      "as_of": null
+    }
+  ],
+  "context_sources": [],
+  "policy": {
+    "mode": "standard",
+    "as_of": "2026-09-14",
+    "stakes": "normal",
+    "research": "provided_only",
+    "max_revisions": 2,
+    "max_units_per_source": 120,
+    "max_clusters": 200,
+    "max_evidence_items": 80,
+    "max_schema_retries": 2,
+    "critic_context": "same_context"
+  }
+}

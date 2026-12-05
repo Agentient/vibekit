@@ -1,0 +1,71 @@
+{
+  "schema_valid": true,
+  "semantic_checks_are_model_judgments": true,
+  "release_status": "needs_review",
+  "improvement": "supported_by_rubric",
+  "blocking_issues": [
+    "Material unresolved unit: U1",
+    "Material unresolved unit: U2"
+  ],
+  "qualifications": [
+    "Critique used the same conversation context; it was not an independent evaluation.",
+    "Source blinding or order-swap bias control was not fully performed."
+  ],
+  "scores": {
+    "SRC1": 0.5,
+    "SRC2": 0.5,
+    "CANDIDATE": 1.0
+  },
+  "critical_regressions": [],
+  "revision_round": 0,
+  "checks": [
+    {
+      "name": "coverage_regression",
+      "status": "pass",
+      "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+      "unit_ids": []
+    },
+    {
+      "name": "contradictions",
+      "status": "pass",
+      "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+      "unit_ids": []
+    },
+    {
+      "name": "evidence_integrity",
+      "status": "pass",
+      "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+      "unit_ids": []
+    },
+    {
+      "name": "uncertainty_integrity",
+      "status": "pass",
+      "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+      "unit_ids": []
+    },
+    {
+      "name": "traceability",
+      "status": "pass",
+      "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+      "unit_ids": []
+    },
+    {
+      "name": "coherence",
+      "status": "pass",
+      "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+      "unit_ids": []
+    },
+    {
+      "name": "unsupported_new_claims",
+      "status": "pass",
+      "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+      "unit_ids": []
+    },
+    {
+      "name": "dependency_compatibility",
+      "status": "pass",
+      "detail": "Expected semantic outcome for this synthetic fixture; not machine proof of entailment.",
+      "unit_ids": []
+    }
+  ]
+}

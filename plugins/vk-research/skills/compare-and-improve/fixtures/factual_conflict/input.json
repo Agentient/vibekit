@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "fixture-factual_conflict",
+  "request": "Using only the supplied fictional specification, state the maximum number of retries.",
+  "responses": [
+    {
+      "id": "SRC1",
+      "label": "SRC1",
+      "text": "The supplied Nimbus v1 specification allows 3 retries.",
+      "kind": "response",
+      "as_of": null
+    },
+    {
+      "id": "SRC2",
+      "label": "SRC2",
+      "text": "The supplied Nimbus v1 specification allows 5 retries.",
+      "kind": "response",
+      "as_of": null
+    }
+  ],
+  "context_sources": [
+    {
+      "id": "CTX1",
+      "label": "CTX1",
+      "text": "FICTIONAL TEST SPECIFICATION: Nimbus v1 allows a maximum of 3 retries.",
+      "kind": "user_context",
+      "as_of": null
+    }
+  ],
+  "policy": {
+    "mode": "standard",
+    "as_of": "2026-09-14",
+    "stakes": "normal",
+    "research": "provided_only",
+    "max_revisions": 2,
+    "max_units_per_source": 120,
+    "max_clusters": 200,
+    "max_evidence_items": 80,
+    "max_schema_retries": 2,
+    "critic_context": "same_context"
+  }
+}

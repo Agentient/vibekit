@@ -1,0 +1,25 @@
+{
+  "title": "Synthesized answer",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Recommendation",
+      "text": "Do not rely on recovery support until an applicable specification or controlled recovery test verifies it.",
+      "assertions": [
+        {
+          "id": "A1",
+          "text": "Do not rely on recovery support until an applicable specification or controlled recovery test verifies it.",
+          "unit_ids": [
+            "U3"
+          ],
+          "evidence_ids": [],
+          "kind": "recommendation",
+          "conditional": false
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Recovery support is unverified; the inputs conflict and no accessed evidence is available."
+  ]
+}

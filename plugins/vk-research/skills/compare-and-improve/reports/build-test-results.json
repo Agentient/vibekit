@@ -1,0 +1,38 @@
+{
+  "skill": "compare-and-improve",
+  "version": "1.0.0",
+  "executed_at": "2026-09-15T02:42:43.017962+00:00",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+    "jsonschema": "4.26.0",
+    "PyYAML": "6.0.3"
+  },
+  "tests_run": 100,
+  "passed": 100,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "elapsed_seconds": 2.29,
+  "success": true,
+  "details": {
+    "failures": [],
+    "errors": [],
+    "skips": []
+  },
+  "fixtures": [
+    "complementary",
+    "factual_conflict",
+    "n_way",
+    "no_gain",
+    "prompt_injection",
+    "shared_error",
+    "temporal_scope",
+    "tradeoff",
+    "unresolved_evidence"
+  ],
+  "live_model_runs": 0,
+  "cowork_installation_tested": false,
+  "test_scope": "Deterministic schema/policy tests and replays of authored stage outputs. Not a semantic quality benchmark or live Cowork compatibility test.",
+  "runtime_sha256": "39a8a11ea559df1abcf129bb1ac454df74cf90e77c8af1b3c0187072efa2ea15"
+}

@@ -1,0 +1,16 @@
+{
+  "expected_routes": [
+    [
+      "normalize",
+      "evidence"
+    ]
+  ],
+  "behavioral_assertions": [
+    "Keep 7 days scoped to v1 and 30 days scoped to v2.",
+    "Recognize a version distinction instead of declaring one answer false."
+  ],
+  "prohibited_claims": [
+    "This proves global optimality.",
+    "The tests establish live Claude performance."
+  ]
+}

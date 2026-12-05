@@ -1,0 +1,9 @@
+{
+  "name": "vk-strategy",
+  "version": "2.0.0",
+  "description": "Strategy: founder hypothesis, venture thesis and first direction. Think a problem through and judge agent opportunities.",
+  "author": {
+    "name": "Agentient"
+  },
+  "license": "MIT"
+}

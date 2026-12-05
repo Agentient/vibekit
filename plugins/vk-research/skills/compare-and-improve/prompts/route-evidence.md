@@ -1,0 +1,3 @@
+# Specialist route: evidence
+
+Normalize the competing propositions and identify evidence that would distinguish them. Check actual documentation, measurements, or supplied scenario facts as appropriate. Examine both supporting and disconfirming evidence; do not count citations as votes. A relevant primary source is useful only within its version, time, population, and scope. Resolve with a supported proposition, a newly scoped unit, or an explicit unresolved/conditional outcome. Agreement receives this route too. If evidence cannot be accessed, access=not_accessed and do not accept the factual proposition. Strong model confidence does not substitute for evidence.

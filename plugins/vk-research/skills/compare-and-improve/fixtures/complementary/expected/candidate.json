@@ -1,0 +1,43 @@
+{
+  "title": "Synthesized answer",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Recommendation",
+      "text": "Release to a small pilot before a broad rollout.\n\nLog failures and stop the rollout when acceptance checks fail.\n\nDefine and rehearse rollback before expanding the pilot.",
+      "assertions": [
+        {
+          "id": "A1",
+          "text": "Release to a small pilot before a broad rollout.",
+          "unit_ids": [
+            "U1"
+          ],
+          "evidence_ids": [],
+          "kind": "recommendation",
+          "conditional": false
+        },
+        {
+          "id": "A2",
+          "text": "Log failures and stop the rollout when acceptance checks fail.",
+          "unit_ids": [
+            "U2"
+          ],
+          "evidence_ids": [],
+          "kind": "recommendation",
+          "conditional": false
+        },
+        {
+          "id": "A3",
+          "text": "Define and rehearse rollback before expanding the pilot.",
+          "unit_ids": [
+            "U3"
+          ],
+          "evidence_ids": [],
+          "kind": "recommendation",
+          "conditional": false
+        }
+      ]
+    }
+  ],
+  "limitations": []
+}

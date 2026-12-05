@@ -1,0 +1,33 @@
+{
+  "title": "Synthesized answer",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Recommendation",
+      "text": "Release to a small pilot first.\n\nLog failures before expanding the rollout.",
+      "assertions": [
+        {
+          "id": "A1",
+          "text": "Release to a small pilot first.",
+          "unit_ids": [
+            "U1"
+          ],
+          "evidence_ids": [],
+          "kind": "recommendation",
+          "conditional": false
+        },
+        {
+          "id": "A2",
+          "text": "Log failures before expanding the rollout.",
+          "unit_ids": [
+            "U2"
+          ],
+          "evidence_ids": [],
+          "kind": "recommendation",
+          "conditional": false
+        }
+      ]
+    }
+  ],
+  "limitations": []
+}
