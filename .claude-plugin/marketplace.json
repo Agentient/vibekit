@@ -35,16 +35,9 @@
       "category": "architecture"
     },
     {
-      "name": "vk-marketing",
-      "source": "./plugins/vk-marketing",
-      "description": "Marketing: distribution content with calibrated voice and evidence discipline.",
-      "version": "2.0.0",
-      "category": "marketing"
-    },
-    {
       "name": "vk-documents",
       "source": "./plugins/vk-documents",
-      "description": "Documents: Diataxis documentation and diagrams in open formats (Mermaid, Draw.io, Excalidraw, D2).",
+      "description": "Documents and content: shared production skills used by every domain. Diataxis documentation, diagrams in open formats (Mermaid, Draw.io, Excalidraw, D2), and written content with calibrated voice.",
       "version": "2.0.0",
       "category": "documents"
     },

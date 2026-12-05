@@ -1,6 +1,6 @@
 # vibekit
 
-Skills for founders and builders, organized by Agentient's 11 domains: strategy, research, product, design, architecture, build, marketing, sales, support, documents, admin. See README.md for the skill list and RECOMMENDED.md for vendor skills that vibekit deliberately does not copy.
+Skills for founders and builders, organized by Agentient's 11 domains: strategy, research, product, design, architecture, build, marketing, sales, support, documents (documents and content, shared by all domains), admin. See README.md for the skill list and RECOMMENDED.md for vendor skills that vibekit deliberately does not copy.
 
 ## Layout
 

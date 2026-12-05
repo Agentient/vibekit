@@ -21,13 +21,15 @@ Install only the domains you need. Plugin names start with `vk-` so they do not 
 | Design | vk-design | ooux |
 | Architecture | vk-architecture | architecture-discovery |
 | Build | none yet | |
-| Marketing | vk-marketing | content-writer |
+| Marketing | none yet | Content strategy is next |
 | Sales | none yet | |
 | Support | none yet | |
-| Documents | vk-documents | create-documentation, create-visualization |
+| Documents and content | vk-documents | create-documentation, create-visualization, content-writer |
 | Admin | vk-admin | deepen-prompt, prompt-creator, project-instructions-writer, skill-assessor, detox |
 
 Start with these eight: think-with-me, create-research-brief, research-report, compare-and-improve, deepen-prompt, create-visualization, create-documentation and skill-assessor.
+
+Content is split in three layers. Each domain keeps its own brief skill (what to say, to whom, and why), such as content strategy in marketing. The shared production skills (how to make it) live in vk-documents and serve every domain. Storing, scheduling and publishing content is platform software, not a skill.
 
 ## Research flow
 
