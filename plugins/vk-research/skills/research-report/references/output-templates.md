@@ -22,7 +22,7 @@ The two top layers are slot-for-slot parallel. The same evidence layer supports 
 
 ```
 ═══════════════════════════════════════════════
-FINDINGS LAYER  (read every time; ~180 words; forwardable as-is)
+FINDINGS LAYER  (read every time; ~200 words; forwardable as-is)
 ═══════════════════════════════════════════════
 1. WHAT WE LEARNED                       [3–4 sentences, ~60 words]
    The headline findings, written to survive being forwarded alone with zero
@@ -39,6 +39,9 @@ FINDINGS LAYER  (read every time; ~180 words; forwardable as-is)
 5. WHERE THIS FEEDS                      [1 line, ~15 words]
    What this synthesis is for / which downstream artifact or skill consumes it
    (skill, best-practice rules, formal document, blog, or a decision).
+6. WORTH CHECKING                        [2 lines, ~25 words]
+   Two questions the reader could send back as written, each naming the
+   weakest load-bearing claim, figure, or missing context above. See below.
 ───────────────────────────────────────────────  ← hard divider
 EVIDENCE LAYER  (skipped by default; no length cap — see below)
 ───────────────────────────────────────────────
@@ -48,11 +51,22 @@ Findings-mode never advises. If a recommendation appears in WHAT WE LEARNED or K
 
 ---
 
+### WORTH CHECKING rules (both modes)
+
+This slot turns the gaps above into a next question the reader can act on. It helps a founder tell advice that is only sourced from advice that has been tested.
+
+- Write each line in the first person, as a question the reader could paste back verbatim. Keep it under about 120 characters.
+- Tie each line to something concrete in the top layer: a named figure, a reasoning step, or context the research had to assume. Generic lines such as "verify these facts" fail the slot.
+- Aim the two lines at the lowest-tier claims the conclusion depends on. Draw from four checks: is this fact sourced, does this step follow, what context was assumed, and has anyone actually done this or is it only sourced?
+- Leave the slot out when the user already asked for verification or citations inline, asked for the quick version, or the report only restructures material the user supplied. Write "None: verification was done inline" instead of padding.
+
+---
+
 ## Decision-mode top layer (opt-in)
 
 ```
 ═══════════════════════════════════════════════
-DECISION LAYER  (read every time; ~180 words; forwardable as-is)
+DECISION LAYER  (read every time; ~200 words; forwardable as-is)
 ═══════════════════════════════════════════════
 1. THE CALL                              [3–4 sentences, ~60 words]
    The recommendation + what it commits you to. Written so it survives being
@@ -68,6 +82,9 @@ DECISION LAYER  (read every time; ~180 words; forwardable as-is)
    de-risk it. One risk, not a register.
 5. NEXT ACTION                           [1 line, ~15 words]
    One verb, doable today. The next irreversible step, not a plan.
+6. WORTH CHECKING                        [2 lines, ~25 words]
+   Two questions the reader could send back as written, each naming the
+   assumption or figure the call leans on hardest. See below.
 ───────────────────────────────────────────────  ← hard divider
 EVIDENCE LAYER  (skipped by default; no length cap — see below)
 ───────────────────────────────────────────────
