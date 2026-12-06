@@ -7,43 +7,43 @@
   },
   "plugins": [
     {
-      "name": "vk-strategy",
-      "source": "./plugins/vk-strategy",
+      "name": "agentient-strategy",
+      "source": "./plugins/agentient-strategy",
       "description": "Strategy: founder hypothesis, venture thesis and first direction. Think a problem through and judge agent opportunities.",
       "version": "2.0.0",
       "category": "strategy"
     },
     {
-      "name": "vk-research",
-      "source": "./plugins/vk-research",
+      "name": "agentient-research",
+      "source": "./plugins/agentient-research",
       "description": "Research: multi-model research briefs, human-facing research reports, comparing answers, tech research, interviews and expert panels, with evidence and confidence labels.",
       "version": "2.0.0",
       "category": "research"
     },
     {
-      "name": "vk-design",
-      "source": "./plugins/vk-design",
+      "name": "agentient-design",
+      "source": "./plugins/agentient-design",
       "description": "Design: object-oriented UX (OOUX/ORCA) to structure a product around its objects.",
       "version": "2.0.0",
       "category": "design"
     },
     {
-      "name": "vk-architecture",
-      "source": "./plugins/vk-architecture",
+      "name": "agentient-architecture",
+      "source": "./plugins/agentient-architecture",
       "description": "Architecture: discovery before design (questions, assumptions, stakeholders) for enterprise and platform architecture.",
       "version": "2.0.0",
       "category": "architecture"
     },
     {
-      "name": "vk-documents",
-      "source": "./plugins/vk-documents",
+      "name": "agentient-documents",
+      "source": "./plugins/agentient-documents",
       "description": "Documents and content: shared production skills used by every domain. Diataxis documentation, diagrams in open formats (Mermaid, Draw.io, Excalidraw, D2), and written content with calibrated voice.",
       "version": "2.0.0",
       "category": "documents"
     },
     {
-      "name": "vk-admin",
-      "source": "./plugins/vk-admin",
+      "name": "agentient-admin",
+      "source": "./plugins/agentient-admin",
       "description": "Admin: prompts, project instructions, skill quality and a Claude setup audit.",
       "version": "2.0.0",
       "category": "admin"
