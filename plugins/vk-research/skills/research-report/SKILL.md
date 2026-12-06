@@ -131,10 +131,10 @@ Do not re-derive confidence from scratch. The input reports already carry tiers 
 
 Two layers. The split is the cognitive-load win and is purpose-agnostic; only the top layer's character changes by mode. Load [references/output-templates.md](references/output-templates.md) for full templates.
 
-**Top layer** (read every time, ~180 words, written to survive being forwarded with zero context above it):
+**Top layer** (read every time, ~200 words, written to survive being forwarded with zero context above it):
 
-- *Findings-mode slots*: WHAT WE LEARNED · KEY INSIGHTS (3 lines) · CONFIDENCE & GAPS · BIGGEST UNKNOWN · WHERE THIS FEEDS.
-- *Decision-mode slots*: THE CALL · WHY (3 lines) · CONFIDENCE & REVERSAL · BIGGEST RISK · NEXT ACTION.
+- *Findings-mode slots*: WHAT WE LEARNED · KEY INSIGHTS (3 lines) · CONFIDENCE & GAPS · BIGGEST UNKNOWN · WHERE THIS FEEDS · WORTH CHECKING.
+- *Decision-mode slots*: THE CALL · WHY (3 lines) · CONFIDENCE & REVERSAL · BIGGEST RISK · NEXT ACTION · WORTH CHECKING.
 
 The two are slot-for-slot parallel, so the same body supports either by swapping the top layer.
 
@@ -153,6 +153,7 @@ Before finalizing, check:
 - **Forwardability.** The top layer stands alone with no context above it. A reader pasting only the top layer into an email loses nothing essential.
 - **Comparison integrity (2+ reports).** Every entity covered on every axis, or the gap is named. No entity silently dropped.
 - **Confidence honesty.** No synthesis claim rated above its source tier. Cross-entity corroboration only where primaries differ.
+- **Worth checking.** Each WORTH CHECKING line names a specific claim, figure, or assumption from the top layer and aims at a low-tier claim the conclusion leans on. At least one asks whether the claim has been tested in use or is only sourced. Drop the slot if the user already asked for inline verification.
 - **Length discipline.** Top layer near its word budget. The evidence layer carries the depth; the top layer resists growing.
 
 ---
@@ -232,5 +233,5 @@ Given 2+ consolidated reports → human-facing comparative synthesis (findings-m
 default_mode: "findings"        # findings | decision
 default_pattern: "infer"        # infer from content, or set explicitly
 confidence_inheritance: true    # roll up from source reports; do not re-derive
-top_layer_word_budget: 180
+top_layer_word_budget: 200
 ```

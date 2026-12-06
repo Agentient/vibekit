@@ -39,6 +39,8 @@ Run each rule through these tests, in order. Stop at the first test that applies
 4. Heavy: is it a procedure, style guide, template, data, or long list? Move to a reference file and add a pointer.
 5. Silent failure: if Claude got this wrong, would the error go unnoticed until it cost something? Keep and state plainly. These are the non-derivable rules: audience, voice, decision boundaries, confidentiality, money, legal limits, and what "done" means.
 
+If the user wants Claude to end answers with follow-up or review questions, use [references/closing-questions.md](references/closing-questions.md) instead of drafting that rule from scratch. Its skip rules are the part people leave out.
+
 Also flag these style problems wherever they appear: rules with no reason, rigid if-then rules where judgment would do, worked examples, repeated rules, ALL CAPS or "IMPORTANT", and memory instructions such as "remember that I prefer".
 
 ## Step 4: Draft (Write mode)

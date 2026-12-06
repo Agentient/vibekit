@@ -7,6 +7,7 @@ vibekit does not copy skills that a vendor maintains. Install these instead. Che
 | Word, PDF, PowerPoint, Excel files | Anthropic's built-in docx, pdf, pptx, xlsx skills | Built in on claude.ai and Claude Code |
 | Writing or testing a skill | Anthropic skill-creator | vibekit's skill-assessor audits a finished skill |
 | Building an MCP server | Anthropic mcp-builder | |
+| Follow-up questions that help you check an AI answer before acting on it | Anthropic `discernment-nudge` skill (github.com/anthropics/skills, Apache 2.0) | Checked 6 December 2026. Skip it if your own instructions already end answers with questions. vibekit's research-report has its own WORTH CHECKING slot, and project-instructions-writer has a paste-in version |
 | Security review of code | Claude Security plugin (Anthropic plugin directory) | |
 | Specs, roadmaps, user-research synthesis | Anthropic `product-management` plugin | Use product-management:synthesize-research for your own interviews and surveys |
 | Code review, architecture decision records, debugging | Anthropic `engineering` plugin | |
