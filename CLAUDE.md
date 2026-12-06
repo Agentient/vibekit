@@ -5,8 +5,8 @@ Skills for founders and builders, organized by Agentient's 11 domains: strategy,
 ## Layout
 
 ```
-.claude-plugin/marketplace.json   catalog of the vk-* plugins
-plugins/vk-<domain>/
+.claude-plugin/marketplace.json   catalog of the agentient-* plugins
+plugins/agentient-<domain>/
   .claude-plugin/plugin.json
   skills/<skill-name>/SKILL.md     plus references/, templates/, scripts/ as needed
 ```
@@ -19,7 +19,7 @@ A domain gets a plugin only once it has a skill. Do not add placeholder skills.
 2. Frontmatter holds `name` and `description` only, so skills can later ship to Codex and Antigravity unchanged.
 3. Every "use X" pointer names a skill that exists in this repo or a vendor skill listed in RECOMMENDED.md.
 4. Model names and tool settings live in one reference file per skill, each fact with the date it was checked. Check them by search, not memory.
-5. Run `claude plugin validate plugins/vk-<domain>` before committing.
+5. Run `claude plugin validate plugins/agentient-<domain>` before committing.
 6. Test a new or changed skill on one real project before calling it done.
 7. Before adding a skill, check whether an existing skill or a vendor skill already covers it. Extend before creating.
 8. A skill reads only files inside its own folder. Point to another skill by its name, never by a path such as `../other-skill/`. Paths break when skills are served over MCP or copied to another platform.
